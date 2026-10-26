@@ -1,182 +1,147 @@
-# Publication Bunching at SCImago Q1/Q2 Thresholds: Evidence from Southeast Asia
+# Publication Concentration near Journal Quartile Boundaries: Evidence from Thailand
 
-This repository contains the data pipeline and analysis code for a study of **strategic publication bunching** around SCImago journal quality thresholds in Thailand, Malaysia, and Singapore (2016–2025). Using a Chetty et al. (2011)-style bunching estimator, the project tests whether researchers affiliated with Thai institutions concentrate publications in journals just above the Q1/Q2 boundary — consistent with incentive schemes that reward Q1 publications — and whether this concentration intensified after 2019.
+This repository contains the revised descriptive analysis of publication concentration near journal-quartile boundaries, with Thailand as the primary sample and Singapore and Malaysia as descriptive comparisons. Period and country comparisons do not identify causal effects of publication incentives.
 
-> **Data availability:** Raw publication data are not included in this repository due to Elsevier's terms of use for Scopus data. The collection script (`scopus_datapull.py`) and full instructions for reproducing the dataset from scratch are provided below. SCImago Journal Rankings files are freely available and download instructions are included.
+## Repository files
 
----
+| File | Purpose |
+|---|---|
+| `analysis_notebook.ipynb` | Complete revised analysis pipeline |
+| `bunching_tools.py` | Shared preparation, estimation and figure functions (`paper-primary-v4`) |
+| `02_timing_and_specification_checks.ipynb` | Optional standalone timing and specification rerun |
+| `03_journal_composition_checks.ipynb` | Optional standalone composition rerun |
+| `Appendix_Figure_A7_Official_Q1_Boundary.ipynb` | Separate official-boundary robustness check; run independently |
+| `requirements.txt` | Analysis environment dependencies |
+| `VALIDATION_REPORT.md` | Validation scope recorded during development |
+| `BOUNDARY_UPDATE.md` | Development notes on boundary and inference updates |
+| `MANUSCRIPT_ANALYSIS_PLAN.md` | Earlier planning document; not the final manuscript or exhibit numbering |
+| `scopus_datapull.py` | Original collection script, retained for provenance |
+| `Manuscript_21May.pdf` | Original manuscript, retained for historical reference; superseded by the revised analysis |
 
-## Repository Structure
+Raw publication records and annual ranking CSVs are not included. Use your existing input data; updating the analysis does not require another Scopus collection run. The study was preregistered, with implementation changes and additional exploratory checks documented in the manuscript's Appendix A1. Historical output filenames and development plans do not necessarily match final manuscript numbering or the subset of analyses reported.
 
-```
-.
-├── scopus_datapull.py          # Scopus API data collection script
-└── analysis_notebook.ipynb     # Main analysis notebook (Deepnote/Jupyter)
-```
+Install the analysis environment with `pip install -r requirements.txt`. The retained collection script is separate from this workflow and may require additional dependencies and Scopus credentials.
 
-Once you have collected the data (see Replication Instructions below), place the following files in the same directory before running the notebook:
+## Appendix Figure A7: official Q1 boundary check
 
-```
-├── papers_thailand.csv         # from scopus_datapull.py
-├── papers_malaysia.csv         # from scopus_datapull.py
-├── papers_singapore.csv        # from scopus_datapull.py
-├── scimagojr 2015.csv          # from SCImago (see Step 3)
-├── scimago_2016.csv
-├── ...
-└── scimago_2025.csv
-```
+Run `Appendix_Figure_A7_Official_Q1_Boundary.ipynb` separately after setting `DATA_DIR`, `RANK_DIR` and `OUT`. It needs `papers_thailand.csv` and annual SCImago files for 2016–2025. The helper module is embedded, so no separate module import is needed for this notebook.
 
----
+The notebook compares the reference reconstruction, midpoint ranks, and midpoint ranks translated so that the identifiable official Q1 transition is at 75. It uses a common sample, audits ambiguous transitions and inconsistent classifications, and exports exclusion counts. It does not rescale ranks separately within quartiles or replace the main running variable. Both paper and journal bootstrap intervals are produced (1,000 replications by default), including one- and five-point windows. The official-boundary check is exploratory.
 
-## Data Sources
+Outputs are written to `outputs/official_boundary_robustness`, including `Appendix_Figure_A7_official_boundary.pdf`, a PNG, a separate caption text file, `boundary_estimates.csv`, `window_official_labels.csv`, category/journal audits and sample coverage. The PDF is figure-only. Inspect sample retention and both bootstrap intervals before interpreting the result.
 
-### Scopus publication records
+## What to upload
 
-Collected via `scopus_datapull.py` using the [Elsevier Scopus Search API](https://dev.elsevier.com/documentation/SCOPUSSearchAPI.wadl). The script queries all journal articles (`DOCTYPE(ar)`) by country affiliation × publication year × subject area across 26 ASJC codes, deduplicates by Scopus paper ID, and saves results incrementally with checkpoint/resume logic.
+For a complete 2016–2025 run, upload:
 
-| Country | Rows (approx.) | Years covered | Subject areas |
-|---------|---------------|---------------|---------------|
-| Thailand | ~186,000 | 2016–2025 | 26 ASJC codes |
-| Malaysia | ~274,000 | 2016–2025 | 26 ASJC codes |
-| Singapore | ~176,000 | 2016–2025 | 26 ASJC codes |
+1. `analysis_notebook.ipynb` from this package.
+2. **The updated `bunching_tools.py` from this package. Replace the old copy.**
+3. `papers_thailand.csv`, `papers_singapore.csv`, `papers_malaysia.csv`.
+4. Annual SCImago CSVs for 2015–2025, named `scimagojr YYYY.csv` or `scimago_YYYY.csv`.
 
-Each row is one article–subject-area observation with the following fields:
+That is 16 essential files. The ranking year 2015 supports lagged 2016 matching. The data files are not included in this repository. Do not rerun the Scopus collection script. No credentials are required.
 
-| Column | Description |
-|--------|-------------|
-| `scopus_paper_id` | Scopus identifier (e.g. `SCOPUS_ID:85007137567`) |
-| `first_author` | Name of the first-listed author |
-| `affil_country` | Country of primary affiliation |
-| `journal` | Journal/publication name |
-| `issn` | Print ISSN (digits only) |
-| `eissn` | Electronic ISSN (digits only) |
-| `year` | Publication year |
-| `subject_code` | 4-letter ASJC subject area code (e.g. `ECON`) |
-| `subject_area` | Full subject area label |
+Install dependencies if needed: `%pip install numpy pandas matplotlib`.
 
-> **Note:** The Scopus API caps results at 4,975 records per query cell (country × year × subject). Cells exceeding this limit are flagged in the script output.
+## Run order
 
-### SCImago Journal Rankings
+Restart Python after replacing the module. Open `analysis_notebook.ipynb` and run it from top to bottom. It is now the complete pipeline, including timing checks, composition checks, reconciliation, and figures/tables. You do **not** need to run notebooks 02 and 03 afterward. They remain optional standalone reruns and use the same shared module and configurations.
 
-Annual journal-level rankings downloaded directly from [SCImago Journal & Country Rank](https://www.scimagojr.com/journalrank.php). Files use semicolon (`;`) delimiters. Key columns used in analysis: `Issn`, `SJR`, `SJR Best Quartile`, `Categories` (official SCImago subject categories, semicolon-separated). The 2015 file is included for lagged robustness checks.
+Keep the module and data together. The setup locates the module in the working directory or `/datasets/_deepnote_work`; set `MODULE_DIR` only if discovery is ambiguous, and change `DATA_DIR` if CSVs are elsewhere. Use the same `ANALYSIS_YEARS`, `COUNTRIES_TO_RUN`, `BOOTSTRAPS` and specification across runs. Default bootstraps: 500. A reduced-bootstrap run is for troubleshooting, not final inference.
 
----
+If both ranking filenames exist, the notebook retains `scimagojr YYYY.csv` and backs up `scimago_YYYY.csv`, recording file hashes. Non-identical files must be reviewed to ensure the intended ranking version was selected. Originals are never overwritten.
 
-## Running Variable Construction
+## Outputs
 
-The running variable is the **official SCImago best-category SJR percentile**: for each paper, we identify its journal's SCImago category percentile for every category the journal belongs to in the matching publication year, then take the highest (best) category percentile. The Q1/Q2 boundary falls at the **75th percentile**; Q2/Q3 at the 50th; Q3/Q4 at the 25th.
+- `outputs/main`: sample audits, matching decisions, ranking validation, main estimates, paper-bootstrap primary estimates and separately labelled journal robustness, descriptive changes, field groups, Q2 and upper tail.
+- `outputs/timing`: annual/lagged estimates, alternative periods, specification/placebo/tie grids.
+- `outputs/composition`: journal influence, stable journals, journal supply, publisher and field-composition checks.
+- `outputs/reconciliation`: original-code benchmark and sequential correction bridge; comparison with printed manuscript coefficients.
+- `outputs/manuscript`: counterparts of original Figures 1–9/A1–A3, compact tables, added diagnostic figures, captions, exhibit manifest and numerical-output index.
 
-> **Pre-registration deviation:** The pre-registered running variable used within-broad-ASJC percentile (26 codes) computed on the three-country sample. Post-registration verification showed only 45.9% agreement with official SCImago quartile assignments, because the sample-based ranking used a biased subset of the global journal distribution rather than SCImago's full global ranking. The official SCImago within-category percentile (310 granular categories) produces the correct Q1/Q2 boundary at the 75th percentile and is used throughout.
+The last cell creates `revision_results.zip` containing generated outputs (excluding input backups), ready to upload for review.
 
----
+Read `MANUSCRIPT_ANALYSIS_PLAN.md` for exhibit locations, reviewer-point mapping and remaining writing/data limitations. Appendix B's fiscal calculation is deliberately retired. No results should be called reform effects or welfare losses.
 
-## Analysis (`analysis_notebook.ipynb`)
+## Matching and measurement
 
-The notebook is structured as follows:
+The module excludes ISSN 20971605 in ranking year 2021, preserving both ranking records. Print/electronic conflicts use a unique exact recorded-title match (case/outer whitespace ignored); unresolved cases remain unmatched. Candidate choices and impact counts are exported. Other ambiguous ISSNs stop execution. These are transparent matching rules, not external verification of all metadata.
 
-1. **Data loading** — merge country-level Scopus files; load all SCImago annual files; parse official SCImago categories; build a lookup index keyed on `(issn, year, category)`.
-2. **Running variable** — assign each paper its best-category SJR percentile; verify agreement with official quartile labels (should be ≥95%).
-3. **Distribution diagnostics** — histograms of the running variable by country, with quartile boundaries marked.
-4. **Main bunching estimates** — Chetty et al. (2011) bunching coefficient (*b*) at the Q1/Q2 cutoff for Thailand and Singapore in two periods: 2016–2019 (pre) and 2020–2025 (post). Bootstrap standard errors (*n* = 500). Main specification: 4th-order polynomial, local fitting window 60–90, exclusion region ±5 percentile points.
-5. **Difference-in-changes test** — compares change in *b* from pre to post period between Thailand and Singapore.
-6. **Robustness grid** — repeats estimates across polynomial orders (3–7) × fitting windows (55–95, 60–90, 65–85).
-7. **Q2/Q3 placebo** — bunching check at the 50th percentile for Thailand (fitting window 35–65).
-8. **Excess-paper counts** — translates the bunching coefficient into absolute and percentage excess papers at the Q1/Q2 boundary.
-9. **Exploratory Malaysia analysis** — replicates main estimates for Malaysia as an additional comparator country.
+The primary percentile is reconstructed from source-category records with an official Q1-Q4 label, ranked by published SJR score within each granular category and year, then maximised across categories. Quartile-bearing book series are retained. The official labels do not mechanically reposition any observation. Descriptive quartile shares use the supplied official labels directly. Check official-quartile agreement near the boundary before interpretation. `b` is not a percentage; the main five-bin percentage excess is 20 × b. Primary confidence intervals use paper resampling; journal resampling is supplementary robustness; ranking measurement uncertainty and policy exposure uncertainty are not identified.
 
-### Output files generated by the notebook
+## Limitations
 
-| File | Contents |
-|------|----------|
-| `running_var_distributions.pdf` | Distribution histograms with quartile thresholds |
-| `thailand_q1q2_bunching_main.pdf` | Main Thailand bunching panel (pre/post) |
-| `singapore_q1q2_bunching_main.pdf` | Main Singapore bunching panel (pre/post) |
-| `diff_in_changes_thailand_singapore.pdf` | Difference-in-changes coefficient plot |
-| `robustness_poly_window_diff_in_changes.pdf` | Robustness grid plot |
-| `additional_thailand_q2q3_bunching.pdf` | Q2/Q3 placebo panels |
-| `exploratory_three_country_comparison.pdf` | Bar chart comparing all three countries |
-| `robustness_poly_window_thailand_singapore.csv` | Full robustness grid results |
-| `additional_thailand_q2q3_results.csv` | Thailand Q2/Q3 estimates |
-| `q1q2_excess_paper_counts_thailand_singapore.csv` | Excess paper counts |
-| `exploratory_malaysia_q1q2_results.csv` | Malaysia estimates |
+University schedules/affiliations, submission dates and complete collaboration metadata are absent. Malaysia may be capped. Publisher exclusions do not identify open-access effects. No new API data are needed for the agreed descriptive scope, but these limitations remain.
 
----
+`VALIDATION_REPORT.md` records the scope of earlier development tests; it is not a certification that every final empirical output has been rerun for this repository update. Publishing this package does not itself rerun the analysis.
 
-## Requirements
+## Recovering after a Python restart
 
-```
-python >= 3.9
-pandas
-numpy
-matplotlib
-requests
-jupyter  # or run in Deepnote
-```
+A restart clears variables but normally leaves exported files in the project filesystem. A `NameError` for `RUN_RECONCILIATION` after a restart means the setup has not been rerun; defining that flag alone will not restore the analysis data.
 
-Install dependencies:
+To resume outputs already generated by this exact primary-definition version, set `START_FRESH_RUN = False` in the configuration cell, rerun that cell, then the `d, ranks, category_ranks, raw = prepare(...)` cell. If the earlier analytical CSVs remain in `outputs/main`, `outputs/timing` and `outputs/composition`, you can then run reconciliation, manuscript exhibits and the final archive cell without repeating the intervening bootstrap analyses. If outputs are incomplete, rerun the missing sections.
 
-```bash
-pip install pandas numpy matplotlib requests jupyter
-```
+The reconciliation reader now processes one ranking year at a time, reads only needed columns and releases intermediate stage data. Completed stages are checkpointed to `original_to_revised_bridge_partial.csv` and `bridge_sample_coverage_partial.csv`. These are partial results until the final files are produced. This reduces peak memory; a screenshot alone cannot establish why a kernel restarted.
 
----
+## Primary definition and ranking sensitivities
 
-## Replication Instructions
+Use `RANK_UNIVERSE = "quartile_labels"` (the default) for the primary paper. The continuous/fine-scale running variable remains a reconstructed percentile. Sources with an SJR score but no quartile label are excluded from the primary ranking denominator. Source-category records carrying Q1-Q4 labels, including eligible book series, are retained.
 
-### Step 1 — Obtain a Scopus API key
+The full main notebook and notebook 02 automatically compare the primary definition with `all_scored_sources` and `journal_only`. These alternatives change the ranking denominator; all modes restrict the matching pool to sources with official Q1-Q4 labels and a usable reconstructed percentile. The sensitivity tables use papers matched under all three definitions, the same estimator and the same paper-bootstrap procedure. They therefore isolate rank construction from changes in paper coverage as far as possible. The separate original-code reconciliation retains the exact earlier sample and lookup logic.
 
-Access to the Scopus Search API requires an institutional subscription to Scopus and a developer API key registered at [Elsevier Developer Portal](https://dev.elsevier.com). Most research universities provide access; check with your library if you are unsure.
+New outputs under `outputs/timing`: `rank_definition_estimates.csv`, `rank_definition_changes.csv`, `rank_definition_quartile_agreement.csv`, `rank_definition_available_coverage.csv` and `rank_definition_common_sample.csv`. `figA09_rank_definitions.pdf` in `outputs/manuscript` plots the common-sample sensitivity estimates. Other robustness analyses and figures use the primary definition.
 
-Once you have a key, set it as an environment variable:
+The setup records the definition and code version. By default (`START_FRESH_RUN = True`), running the first setup cell archives previous outputs under `output_archives/` and begins a fresh output tree, preventing old journal-only results from being included in the new report. Run from the top after replacing both the notebook and module. Do not mix outputs from the earlier definition with this run.
 
-```bash
-export SCOPUS_API_KEY="your_key_here"
-```
+Near-boundary agreement is high but imperfect; inspect residual mismatches. The arithmetic does not guarantee a post-2019 increase or statistically significant bunching. In the Thai data checked independently, primary point estimates are b = 0.731 earlier and 0.807 later. Journal-bootstrap uncertainty is substantial. These findings, rather than the original narrative, should guide interpretation.
 
-The script reads this via `os.environ["SCOPUS_API_KEY"]`. Do not hard-code the key or commit it to version control.
+For the first run after this update, keep `START_FRESH_RUN = True` and run the entire notebook. Earlier journal-only outputs cannot be reused for primary figures. A later interrupted run of the same version may be resumed with `START_FRESH_RUN = False`; the code checks saved definition/version before preserving existing outputs.
 
-### Step 2 — Collect Scopus data
+## Boundary-targeting update (boundary-targeting-v2)
 
-```bash
-python scopus_datapull.py
-```
+Replace BOTH the main notebook and `bunching_tools.py`, restart Python, and run from the top. The package includes compatible versions of optional notebooks 02/03. No new input data are required. Fresh runs archive previous outputs; outputs from the previous code version cannot be resumed as this version.
 
-The script iterates over all combinations of country (Thailand, Malaysia, Singapore) × year (2016–2025) × subject area (26 ASJC codes), pulling up to 4,975 articles per cell. It saves results incrementally to `papers_thailand.csv`, `papers_malaysia.csv`, and `papers_singapore.csv` in the directory specified by `BASE_DIR` in the script (default: current working directory — update this before running).
+The substantive question is concentration immediately inside a potentially rewarded quartile; a post-2019 increase is a separate descriptive question. The original five-point estimates remain the reference, with an automatic numerical equality check. New post-review exploratory diagnostics appear after the Q2/upper-tail cell and before timing checks. No window is selected from its significance.
 
-**Runtime:** Expect several hours for a full run due to API rate limits (0.3 s between requests, with automatic retry on 503/504 errors). The script resumes from partial progress automatically: if an output file already exists, completed cells are skipped.
+`outputs/boundary` contains:
 
-**Quota:** The Scopus API enforces weekly request quotas. If you hit a quota limit, the script stops gracefully and prints a message; rerun after your quota resets.
+- `boundary_width_estimates.csv`: Q1 and Q2, every country/period, widths 1/2/3/5, primary paper-bootstrap intervals; journal intervals are in the separately named robustness file. One degree-4 benchmark is fitted over cutoff +/-15, excluding +/-5; each draw uses that same fitted curve for all widths.
+- `boundary_width_changes.csv`: later-minus-earlier and Thailand change minus Singapore change, using shared paper draws; differences in percentage excess are percentage points, not causal effects.
+- `boundary_density_bins.csv`: observed/fitted counts, shares of ALL matched country-period publications and bin-specific relative excess.
+- `boundary_q1_normalised`, `boundary_q2_normalised` (PNG/PDF): publication shares, common axes across panels.
+- `boundary_q1_relative`, `boundary_q2_relative` (PNG/PDF): observed/fitted minus one, common axes.
+- `boundary_q1_width_profile`, `boundary_q2_width_profile` (PNG/PDF): point estimates for all widths. Intervals are in the estimates table; pointwise intervals are not multiplicity-adjusted.
+- `boundary_adjacent_counts.csv`: raw above/below counts and ratios, which are shape diagnostics, not a causal discontinuity estimator.
+- `boundary_supply_comparison.csv`: publication shares versus the available eligible journal-year distribution. Journal counts do not measure capacity or country-specific outlet accessibility.
+- `boundary_composition_sensitivity.csv`, `boundary_leading_journals.csv`: full grid of point estimates excluding pooled top-five boundary journals or MDPI/Frontiers. Selection uses pooled five-point counts for each cutoff. Restrictions change the population and refit the benchmark; no inferential intervals are attached.
+- `five_point_reference_check.csv`: verifies that the new five-point Q1 estimate equals the original reference on the same sample.
+- `boundary_analysis_notes.md`: captions and interpretation limits.
 
-### Step 3 — Download SCImago data
+These outputs are also copied into `outputs/manuscript`, indexed in the exhibit manifest and included in `revision_results.zip`. Existing numbered figures remain available. Historical reward exposure is unobserved; Q2 is an additional potentially rewarded boundary, not a placebo. A spike, total window excess, a temporal change and a causal incentive response are different claims.
 
-Go to [https://www.scimagojr.com/journalrank.php](https://www.scimagojr.com/journalrank.php), select each year from 2015 to 2025 in the year filter, and download the full CSV export (semicolon-delimited). Save files with the naming convention used in the notebook:
+Paper inference is primary; journal inference is retained only as supplementary robustness. The standard residual bootstrap discussed in conversation is not implemented in this update. Official quartile labels and continuous percentile construction are unchanged from quartile-label-primary-v1. Malaysia remains exploratory. No expenditure or welfare estimate is restored.
 
-```
-scimagojr 2015.csv
-scimago_2016.csv
-scimago_2017.csv
-...
-scimago_2025.csv
-```
+## Journal uncertainty update (paper-primary-v4)
 
-Place all files in the same directory as the notebook, or update the file paths in the loading cell.
+Replace the notebook and module together. A new section after journal/field composition examines why Q1 paper and journal intervals differ. It runs for all requested countries and periods, preserves the existing estimates, and verifies numerical agreement with the existing journal intervals. Figures show each country's pooled period; tables cover all periods.
 
-### Step 4 — Run the analysis notebook
+Outputs under `outputs/uncertainty` (also copied into the manuscript folder and results archive):
 
-```bash
-jupyter notebook analysis_notebook.ipynb
-```
+- `journal_uncertainty_summary.csv`: observed/fitted window totals, both bootstrap intervals, component variability, top-journal variance shares, approximate and simulated standard errors, and validity diagnostics.
+- `journal_influence_top10.csv` and `journal_influence_all.csv`: boundary-paper shares and approximate variance shares reported separately. Fitted-window contributions are signed algebraic projection terms, not journal-specific counterfactual predictions.
+- `journal_bootstrap_components.csv`: draw-level observed and fitted shares, total N and excess, including a fixed-benchmark-share diagnostic.
+- `journal_uncertainty_thailand`, `journal_uncertainty_singapore`, `journal_uncertainty_malaysia` (PNG/PDF): journals driving approximate uncertainty and a comparison of interval widths.
+- `journal_uncertainty_notes.md`: formula, captions, and interpretation.
 
-Or open `analysis_notebook.ipynb` in [Deepnote](https://deepnote.com). Run cells in order; all figures and result CSVs are saved to the working directory.
+The fixed-benchmark-share interval isolates a source of variability and deliberately omits benchmark uncertainty; it is a diagnostic, not an alternative confidence interval for the main claims. High variance influence does not imply poor journal quality, easy acceptance, or a causal response to incentives. Journal concentration may reflect targeting, supply expansion, or both. Existing publisher and journal exclusion checks should be read alongside these diagnostics.
 
----
 
-## Citation
+## Paper-primary update (paper-primary-v4)
 
-If you use this code, please cite the associated paper (details to be added upon publication).
+All primary intervals now use paper resampling: pooled and period results, fields, Q2, annual and lagged profiles, alternative periods, ranking-definition checks, stable-journal samples, placebos, and boundary-width levels and changes. Point-only diagnostics remain point-only. Point estimates and ranking/matching rules are unchanged.
 
----
+Joint paper comparisons resample unique Scopus IDs within observed group-membership strata. A paper shared by countries has the same multiplicity in each country; disjoint periods are resampled separately. Group sizes and observed overlap counts are fixed. This is conditional inference assuming independent papers within strata; it does not account for all journal, author or university dependence. The benchmark is refitted in each draw.
 
-## License
+Supplementary journal outputs are `outputs/main/journal_bootstrap_robustness.csv`, `outputs/main/descriptive_changes_journal_robustness.csv`, and `outputs/boundary/boundary_width_estimates_journal_robustness.csv` / `boundary_width_changes_journal_robustness.csv`. The uncertainty decomposition under `outputs/uncertainty` and its figures are supplementary. Discuss their implications briefly in the manuscript, including any substantive difference in uncertainty. Primary boundary tables contain paper results only.
 
-Code in this repository is released under the [MIT License](LICENSE). SCImago data are provided under the [Creative Commons Attribution-NonCommercial-ShareAlike 3.0 Unported License](https://creativecommons.org/licenses/by-nc-sa/3.0/). Scopus data are subject to [Elsevier's text and data mining terms](https://www.elsevier.com/legal/tdm/elsevier-tdm-terms-and-conditions); users must obtain their own API access and comply with those terms independently.
+Replace both the notebook and module, restart the kernel, then run the main notebook top to bottom. Notebooks 02/03 are optional standalone reruns. The version guard prevents mixing older modules. Fresh-run archiving preserves older outputs. Default repetitions remain 500; increase BOOTSTRAPS consistently for a final precision check if desired. Journal single-group width profiles now use the same ID ordering as the reference journal bootstrap, eliminating purely simulation-order differences between those outputs.
