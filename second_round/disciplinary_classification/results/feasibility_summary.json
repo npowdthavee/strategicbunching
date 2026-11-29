@@ -1,0 +1,47 @@
+{
+  "v2_matched_papers": 174790,
+  "original_h4_query_papers": 68002,
+  "exclusive_alt_h4_papers": 111700,
+  "ambiguous_alt_h4_papers": 5097,
+  "original_h4_ambiguous_alt_papers": 3647,
+  "original_h4_exclusive_opposite_papers": 21,
+  "categories": {
+    "eligible_matched_journal_years": 48693,
+    "journal_years_multiple_granular_categories": 36449,
+    "journal_years_multiple_granular_categories_pct": 74.855,
+    "paper_records_multiple_granular_categories": 121188,
+    "paper_records_multiple_granular_categories_pct": 69.333,
+    "papers_in_sources_multiple_broad_areas": 94184,
+    "papers_in_sources_multiple_broad_areas_pct": 53.884,
+    "unique_journals": 14079,
+    "journals_ever_both_H4_groups": 692
+  },
+  "inferred_category_mapping": {
+    "n_distinct_granular_categories": 310,
+    "mapped_consistently_from_single_area_sources": 306,
+    "category_labels_conflicting_single_area_mapping": 0,
+    "category_labels_without_single_area_evidence": 4
+  },
+  "query_vs_best_category_area": {
+    "both": {
+      "group_A_query": 0,
+      "group_B_query": 2
+    },
+    "group_A_only": {
+      "group_A_query": 11043,
+      "group_B_query": 1139
+    },
+    "group_B_only": {
+      "group_A_query": 844,
+      "group_B_query": 43452
+    },
+    "neither": {
+      "group_A_query": 1114,
+      "group_B_query": 10406
+    },
+    "unmapped": {
+      "group_A_query": 0,
+      "group_B_query": 2
+    }
+  }
+}
