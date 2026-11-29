@@ -1,0 +1,21 @@
+test_category_parse (test_analysis.Tests.test_category_parse) ... ok
+test_clean_switch (test_analysis.Tests.test_clean_switch) ... ok
+test_full_dummy_regression (test_analysis.Tests.test_full_dummy_regression) ... ok
+test_invalid_weights (test_analysis.Tests.test_invalid_weights) ... ok
+test_invalid_world_denominator (test_analysis.Tests.test_invalid_world_denominator) ... ok
+test_invariance (test_analysis.Tests.test_invariance) ... ok
+test_known_contrast (test_analysis.Tests.test_known_contrast) ... ok
+test_match_and_zero_years (test_analysis.Tests.test_match_and_zero_years) ... ok
+test_mismatched_field (test_analysis.Tests.test_mismatched_field) ... ok
+test_missing_quartile_exclusion (test_analysis.Tests.test_missing_quartile_exclusion) ... ok
+test_missing_year_exclusion (test_analysis.Tests.test_missing_year_exclusion) ... ok
+test_reversal_exclusion (test_analysis.Tests.test_reversal_exclusion) ... ok
+test_strict_sjr_caliper (test_analysis.Tests.test_strict_sjr_caliper) ... ok
+test_v2_thresholds (test_analysis.Tests.test_v2_thresholds) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.616s
+
+OK
+
+Real-data checks: exact frozen-v2 agreement for all 174790 matched papers; all 253 retained event trajectories and their controls satisfy the reconstructed thresholds with no missing percentiles. Original raw data and baseline v1/v2 files unchanged.

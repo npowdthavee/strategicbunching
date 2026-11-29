@@ -1,0 +1,32 @@
+{
+  "settings": {
+    "pre_years": [
+      -3,
+      -2,
+      -1
+    ],
+    "post_years": [
+      0,
+      1,
+      2
+    ],
+    "main_post_years": [
+      1,
+      2
+    ],
+    "baseline": -1,
+    "controls": 5,
+    "min_pre_mean": 1,
+    "caliper_RMS_SD": 2
+  },
+  "events_by_direction": {
+    "downgrade": 146,
+    "upgrade": 111
+  },
+  "unique_treated_journals": {
+    "downgrade": 146,
+    "upgrade": 111
+  },
+  "balance_mean": "{('downgrade', 'log_pre_thai'): 0.04460785936133021, ('downgrade', 'log_pre_world'): -0.11356105974797412, ('downgrade', 'log_prior_sjr'): -0.35299502756046586, ('downgrade', 'pre_log_trend'): 0.02685631495390306, ('upgrade', 'log_pre_thai'): 0.05518346855476085, ('upgrade', 'log_pre_world'): 0.01825730140620087, ('upgrade', 'log_prior_sjr'): 0.3778071854248305, ('upgrade', 'pre_log_trend'): 0.08626450402877764}",
+  "inference": "Exploratory matched comparisons; journal-cluster robust t intervals, conditional on selected matches; no multiplicity correction; not causal."
+}

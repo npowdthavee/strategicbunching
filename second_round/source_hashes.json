@@ -1,0 +1,545 @@
+{
+  "note": "Exact raw-byte Git blob hashes of 108 source files imported from 19 November handover and later SCImago audit. Excludes new convenience notebooks and documentation.",
+  "sources": {
+    "second_round/COMPARE_V1_V2.md": {
+      "git_blob_sha1": "2f1a64b06b764aac900a2c71baaf30bd30ad7112",
+      "size_bytes": 5555,
+      "source_path": "COMPARE_V1_V2.md"
+    },
+    "second_round/author_affiliation_retrieval/README.md": {
+      "git_blob_sha1": "1cd1e0df8103a3d6c93a9e049f681c6a583bb6e1",
+      "size_bytes": 11454,
+      "source_path": "author_affiliation_retrieval/README.md"
+    },
+    "second_round/author_affiliation_retrieval/SHA256.json": {
+      "git_blob_sha1": "08b9ca6a581030662330ec90d16df95c54bfc6d2",
+      "size_bytes": 478,
+      "source_path": "author_affiliation_retrieval/SHA256.json"
+    },
+    "second_round/author_affiliation_retrieval/Scopus_Affiliation_Retrieval.ipynb": {
+      "git_blob_sha1": "8197af429418257f3e53437d26b8851a53946b21",
+      "size_bytes": 47716,
+      "source_path": "author_affiliation_retrieval/Scopus_Affiliation_Retrieval.ipynb"
+    },
+    "second_round/author_affiliation_retrieval/VALIDATION.txt": {
+      "git_blob_sha1": "9ba9d6df9217e74811b103bc3bac1283c2c973d2",
+      "size_bytes": 533,
+      "source_path": "author_affiliation_retrieval/VALIDATION.txt"
+    },
+    "second_round/author_affiliation_retrieval/scopus_affiliations.py": {
+      "git_blob_sha1": "655fbdfe8f0cf5b42ebd351e9cd07c04fc294031",
+      "size_bytes": 33226,
+      "source_path": "author_affiliation_retrieval/scopus_affiliations.py"
+    },
+    "second_round/author_affiliation_retrieval/test_scopus_affiliations.py": {
+      "git_blob_sha1": "bae14a6497c4384ea7ec459b99140d2c1b1ed7b1",
+      "size_bytes": 12990,
+      "source_path": "author_affiliation_retrieval/test_scopus_affiliations.py"
+    },
+    "second_round/baseline_v1_recovered/README.md": {
+      "git_blob_sha1": "d559fdb86a6191d4722d736b3ce6bfedaafad3f0",
+      "size_bytes": 391,
+      "source_path": "baseline_v1_recovered/README.md"
+    },
+    "second_round/baseline_v1_recovered/original_matching_notebook.ipynb": {
+      "git_blob_sha1": "c873aeeac0e9afaeb6a0d2586feedf57a562c5b0",
+      "size_bytes": 161917,
+      "source_path": "baseline_v1_recovered/original_matching_notebook.ipynb"
+    },
+    "second_round/comparison_results/saved_three_country_preperiod_common_sample.csv": {
+      "git_blob_sha1": "7f0857eb3b8533cbbf5bba683d557e9db3c06264",
+      "size_bytes": 705,
+      "source_path": "comparison_results/saved_three_country_preperiod_common_sample.csv"
+    },
+    "second_round/comparison_results/saved_three_country_version_bridge.csv": {
+      "git_blob_sha1": "b01380d6c3ea40d8313e57588b4fc3f0f2c8657f",
+      "size_bytes": 9039,
+      "source_path": "comparison_results/saved_three_country_version_bridge.csv"
+    },
+    "second_round/comparison_results/thailand_fresh_seven_stage_bridge.csv": {
+      "git_blob_sha1": "e5bb2e61660cbc589c455c1d64c597f289a1a6dd",
+      "size_bytes": 2539,
+      "source_path": "comparison_results/thailand_fresh_seven_stage_bridge.csv"
+    },
+    "second_round/comparison_results/thailand_preperiod_independent_estimates.csv": {
+      "git_blob_sha1": "c81b4d63014310dcbb2bc4213a9c8b821bf09dab",
+      "size_bytes": 232,
+      "source_path": "comparison_results/thailand_preperiod_independent_estimates.csv"
+    },
+    "second_round/comparison_results/v1_reported_reference_estimates.csv": {
+      "git_blob_sha1": "af673f6880b0207b0d5931abc86828fd38794891",
+      "size_bytes": 1514,
+      "source_path": "comparison_results/v1_reported_reference_estimates.csv"
+    },
+    "second_round/comparison_results/v2_saved_primary_estimates.csv": {
+      "git_blob_sha1": "5ca964c81923db9471267a20722e185438b2470a",
+      "size_bytes": 4537,
+      "source_path": "comparison_results/v2_saved_primary_estimates.csv"
+    },
+    "second_round/comparison_tools/coefficient_audit.py": {
+      "git_blob_sha1": "de51704044c087a36685d2535945db2b7390ef0d",
+      "size_bytes": 6717,
+      "source_path": "comparison_tools/coefficient_audit.py"
+    },
+    "second_round/disciplinary_classification/SCImago_Disciplinary_Classification_Audit.md": {
+      "git_blob_sha1": "4158b855aacf3be020a91d89997d2adf5024730a",
+      "size_bytes": 7710,
+      "source_path": "disciplinary_classification/SCImago_Disciplinary_Classification_Audit.md"
+    },
+    "second_round/disciplinary_classification/assess_scimago_overlap.py": {
+      "git_blob_sha1": "b9a3155b223c8b8f43d43e7f203125e4f728af8e",
+      "size_bytes": 13707,
+      "source_path": "disciplinary_classification/assess_scimago_overlap.py"
+    },
+    "second_round/disciplinary_classification/results/all_original_h4_by_best_area.csv": {
+      "git_blob_sha1": "41e4b5850c8c6b1660e76c4ff54580b349b8b9e2",
+      "size_bytes": 185,
+      "source_path": "disciplinary_classification/results/all_original_h4_by_best_area.csv"
+    },
+    "second_round/disciplinary_classification/results/best_category_area_full_v2.csv": {
+      "git_blob_sha1": "f7572f89e83c9d648ec03c3338576bb8a5293b74",
+      "size_bytes": 83,
+      "source_path": "disciplinary_classification/results/best_category_area_full_v2.csv"
+    },
+    "second_round/disciplinary_classification/results/best_category_area_original_H4_boundary.csv": {
+      "git_blob_sha1": "61d8c36b219db99ecf12c37175cf842aefe4ab8b",
+      "size_bytes": 61,
+      "source_path": "disciplinary_classification/results/best_category_area_original_H4_boundary.csv"
+    },
+    "second_round/disciplinary_classification/results/best_category_area_original_H4_query.csv": {
+      "git_blob_sha1": "9dda71d55ed1efa37046f11048c267ebfcae70a4",
+      "size_bytes": 83,
+      "source_path": "disciplinary_classification/results/best_category_area_original_H4_query.csv"
+    },
+    "second_round/disciplinary_classification/results/category_to_area_inference_summary.json": {
+      "git_blob_sha1": "d829d27c678818bf8a37a1fc2f42a29cf1516aa4",
+      "size_bytes": 207,
+      "source_path": "disciplinary_classification/results/category_to_area_inference_summary.json"
+    },
+    "second_round/disciplinary_classification/results/feasibility_summary.json": {
+      "git_blob_sha1": "a1fe3cc73b5dc2fd16252f980da0711df03067a1",
+      "size_bytes": 1413,
+      "source_path": "disciplinary_classification/results/feasibility_summary.json"
+    },
+    "second_round/disciplinary_classification/results/granular_category_overlap_summary.json": {
+      "git_blob_sha1": "9b15f1f30923a4300173493bac21e31b36842970",
+      "size_bytes": 450,
+      "source_path": "disciplinary_classification/results/granular_category_overlap_summary.json"
+    },
+    "second_round/disciplinary_classification/results/h4_disagreement_summary.json": {
+      "git_blob_sha1": "d9203a9922e8982d9fe5eda6b3f70017201ced29",
+      "size_bytes": 158,
+      "source_path": "disciplinary_classification/results/h4_disagreement_summary.json"
+    },
+    "second_round/disciplinary_classification/results/h4_query_vs_scimago_area_crosstab.csv": {
+      "git_blob_sha1": "26abe6124842399ed69cf5d164803e54885c8698",
+      "size_bytes": 213,
+      "source_path": "disciplinary_classification/results/h4_query_vs_scimago_area_crosstab.csv"
+    },
+    "second_round/disciplinary_classification/results/h4_query_vs_scimago_area_crosstab_75_80.csv": {
+      "git_blob_sha1": "4349679d43cb3ad458f4595af81ed50dff633521",
+      "size_bytes": 192,
+      "source_path": "disciplinary_classification/results/h4_query_vs_scimago_area_crosstab_75_80.csv"
+    },
+    "second_round/disciplinary_classification/results/journal_year_summary.json": {
+      "git_blob_sha1": "64c991ea5d73c3f5c211270e11a8d86c1b5c3636",
+      "size_bytes": 101,
+      "source_path": "disciplinary_classification/results/journal_year_summary.json"
+    },
+    "second_round/disciplinary_classification/results/original_h4_boundary_by_best_area.csv": {
+      "git_blob_sha1": "3c0c1e71ac753a8f208d04d0061bd4b5b916d1ee",
+      "size_bytes": 142,
+      "source_path": "disciplinary_classification/results/original_h4_boundary_by_best_area.csv"
+    },
+    "second_round/disciplinary_classification/results/overlap_summary.csv": {
+      "git_blob_sha1": "2167637fc95ea5578491929f92e28b7cf0b3c47b",
+      "size_bytes": 545,
+      "source_path": "disciplinary_classification/results/overlap_summary.csv"
+    },
+    "second_round/disciplinary_classification/results/query_vs_best_category_area.csv": {
+      "git_blob_sha1": "41e4b5850c8c6b1660e76c4ff54580b349b8b9e2",
+      "size_bytes": 185,
+      "source_path": "disciplinary_classification/results/query_vs_best_category_area.csv"
+    },
+    "second_round/disciplinary_classification/results/raw_subject_duplication_summary.json": {
+      "git_blob_sha1": "b870c1a702276e9fe05e48ff894adfb3701de35a",
+      "size_bytes": 134,
+      "source_path": "disciplinary_classification/results/raw_subject_duplication_summary.json"
+    },
+    "second_round/disciplinary_classification/results/top_ambiguous_journals.csv": {
+      "git_blob_sha1": "3f7b16ef45fdf0623730974a2469e2bff4b7d678",
+      "size_bytes": 1887,
+      "source_path": "disciplinary_classification/results/top_ambiguous_journals.csv"
+    },
+    "second_round/disciplinary_classification/results/top_best_category_mismatch_journals.csv": {
+      "git_blob_sha1": "b0674522b53d8491f749d94d75f762e0d2f9f2a2",
+      "size_bytes": 2545,
+      "source_path": "disciplinary_classification/results/top_best_category_mismatch_journals.csv"
+    },
+    "second_round/disciplinary_classification/results/year_by_area_group.csv": {
+      "git_blob_sha1": "5a5c9efe5c4fff15aca4a80f269c3e3e3f8aa8b0",
+      "size_bytes": 287,
+      "source_path": "disciplinary_classification/results/year_by_area_group.csv"
+    },
+    "second_round/disciplinary_classification/validate_audit.py": {
+      "git_blob_sha1": "672b6744286a6963d6672137e87fbe51b14e7457",
+      "size_bytes": 1709,
+      "source_path": "disciplinary_classification/validate_audit.py"
+    },
+    "second_round/earlier_journal_transition_check/README.md": {
+      "git_blob_sha1": "e82722a13e39b585723e8a3edddc5faaab836403",
+      "size_bytes": 9348,
+      "source_path": "earlier_journal_transition_check/README.md"
+    },
+    "second_round/earlier_journal_transition_check/analyse_transitions.py": {
+      "git_blob_sha1": "0f8ff237f2584d130b59e481fae0ccff53bc1859",
+      "size_bytes": 11312,
+      "source_path": "earlier_journal_transition_check/analyse_transitions.py"
+    },
+    "second_round/earlier_journal_transition_check/input_sha256.json": {
+      "git_blob_sha1": "53b8e5603efa40bf375ad541fc5d373de8d47de9",
+      "size_bytes": 1323,
+      "source_path": "earlier_journal_transition_check/input_sha256.json"
+    },
+    "second_round/earlier_journal_transition_check/summary.json": {
+      "git_blob_sha1": "b662b4eaf0fa30b36108d3348b90a0712a19255a",
+      "size_bytes": 1041,
+      "source_path": "earlier_journal_transition_check/summary.json"
+    },
+    "second_round/journal_exclusion_comparison/DESIGN.md": {
+      "git_blob_sha1": "1fda028de379caef01953ccc507aaad106567d63",
+      "size_bytes": 4643,
+      "source_path": "journal_exclusion_comparison/DESIGN.md"
+    },
+    "second_round/journal_exclusion_comparison/README.md": {
+      "git_blob_sha1": "881614b470f5dca36364ab7bcc4469f05fb6456b",
+      "size_bytes": 5538,
+      "source_path": "journal_exclusion_comparison/README.md"
+    },
+    "second_round/journal_exclusion_comparison/RESULTS.md": {
+      "git_blob_sha1": "c76b9fb50abf0c011f8b844f74f731a4ef10b579",
+      "size_bytes": 9556,
+      "source_path": "journal_exclusion_comparison/RESULTS.md"
+    },
+    "second_round/journal_exclusion_comparison/VALIDATION.txt": {
+      "git_blob_sha1": "67047adc838c9bcc960179d2e2500766b019120a",
+      "size_bytes": 1701,
+      "source_path": "journal_exclusion_comparison/VALIDATION.txt"
+    },
+    "second_round/journal_exclusion_comparison/compare_exclusions.py": {
+      "git_blob_sha1": "498450b3bca9574a1d557b3ba35d8ef6c1f60f2d",
+      "size_bytes": 14098,
+      "source_path": "journal_exclusion_comparison/compare_exclusions.py"
+    },
+    "second_round/journal_exclusion_comparison/results/fixed_exclusion_estimates.csv": {
+      "git_blob_sha1": "3ce7efe349ed2d1dbd637a6ba47585a765f63cf5",
+      "size_bytes": 1513,
+      "source_path": "journal_exclusion_comparison/results/fixed_exclusion_estimates.csv"
+    },
+    "second_round/journal_exclusion_comparison/results/focal_vs_comparison_ci.csv": {
+      "git_blob_sha1": "f4d68b6834e63e6661d657939050719c09f9a1d9",
+      "size_bytes": 440,
+      "source_path": "journal_exclusion_comparison/results/focal_vs_comparison_ci.csv"
+    },
+    "second_round/journal_exclusion_comparison/results/matched_pairs.csv": {
+      "git_blob_sha1": "04fd45a6958aae282ad961eb5a0914d742a16783",
+      "size_bytes": 851,
+      "source_path": "journal_exclusion_comparison/results/matched_pairs.csv"
+    },
+    "second_round/journal_exclusion_comparison/results/selected_journals.csv": {
+      "git_blob_sha1": "8440ae673e5bd700688e15f6ca2774a334e2b538",
+      "size_bytes": 2645,
+      "source_path": "journal_exclusion_comparison/results/selected_journals.csv"
+    },
+    "second_round/journal_exclusion_comparison/results/selected_sets.json": {
+      "git_blob_sha1": "c846f15b465e5db8ada0a9944ddcdcf72004d6cb",
+      "size_bytes": 669,
+      "source_path": "journal_exclusion_comparison/results/selected_sets.json"
+    },
+    "second_round/journal_exclusion_comparison/results/selection_status.csv": {
+      "git_blob_sha1": "be815fc9314694d5ec114a835312e0b4419a3b3b",
+      "size_bytes": 107,
+      "source_path": "journal_exclusion_comparison/results/selection_status.csv"
+    },
+    "second_round/journal_exclusion_comparison/results/summary.json": {
+      "git_blob_sha1": "99456b1e637c6779803d7482c78fbae51a5097a6",
+      "size_bytes": 1824,
+      "source_path": "journal_exclusion_comparison/results/summary.json"
+    },
+    "second_round/journal_exclusion_comparison/test_exclusions.py": {
+      "git_blob_sha1": "bf5261951a4b51ed71b93c29f4c2889565a511e6",
+      "size_bytes": 3350,
+      "source_path": "journal_exclusion_comparison/test_exclusions.py"
+    },
+    "second_round/journal_exclusion_comparison/validate_results.py": {
+      "git_blob_sha1": "fa32a32d0d1ed3a5b6ef955e6b0af5d7c277c624",
+      "size_bytes": 3217,
+      "source_path": "journal_exclusion_comparison/validate_results.py"
+    },
+    "second_round/quartile_transition_analysis/PERIOD_COMPARISON.md": {
+      "git_blob_sha1": "e73ef837bbc52f016a652d97cf73683cb0a843c0",
+      "size_bytes": 11171,
+      "source_path": "quartile_transition_analysis/PERIOD_COMPARISON.md"
+    },
+    "second_round/quartile_transition_analysis/PERIOD_VALIDATION.txt": {
+      "git_blob_sha1": "25eea39b00969207674291bc77ee94e4837f15bd",
+      "size_bytes": 828,
+      "source_path": "quartile_transition_analysis/PERIOD_VALIDATION.txt"
+    },
+    "second_round/quartile_transition_analysis/README.md": {
+      "git_blob_sha1": "512eb7358a4e618052efe0d55df0041e748a9163",
+      "size_bytes": 10217,
+      "source_path": "quartile_transition_analysis/README.md"
+    },
+    "second_round/quartile_transition_analysis/RESULTS.md": {
+      "git_blob_sha1": "81bc9afaa4f3f24b01959d04ee0d22df3271467c",
+      "size_bytes": 7574,
+      "source_path": "quartile_transition_analysis/RESULTS.md"
+    },
+    "second_round/quartile_transition_analysis/VALIDATION.txt": {
+      "git_blob_sha1": "2b5ad0edf9d67c3240cf2ad5895204a46cebf459",
+      "size_bytes": 1412,
+      "source_path": "quartile_transition_analysis/VALIDATION.txt"
+    },
+    "second_round/quartile_transition_analysis/analyse_quartile_transitions.py": {
+      "git_blob_sha1": "456760a9b351d56804077bdd3eaef6698b2bf5d1",
+      "size_bytes": 14491,
+      "source_path": "quartile_transition_analysis/analyse_quartile_transitions.py"
+    },
+    "second_round/quartile_transition_analysis/compare_periods.py": {
+      "git_blob_sha1": "a8c0b133cdaf9e52da93e2958fb3901a6a245239",
+      "size_bytes": 7647,
+      "source_path": "quartile_transition_analysis/compare_periods.py"
+    },
+    "second_round/quartile_transition_analysis/period_results/period_estimates.csv": {
+      "git_blob_sha1": "89386dd9a682a7c0373f4801568664497fc884f9",
+      "size_bytes": 17706,
+      "source_path": "quartile_transition_analysis/period_results/period_estimates.csv"
+    },
+    "second_round/quartile_transition_analysis/period_results/settings.json": {
+      "git_blob_sha1": "4360529b8013941322da4468c5da6979ea89aa15",
+      "size_bytes": 819,
+      "source_path": "quartile_transition_analysis/period_results/settings.json"
+    },
+    "second_round/quartile_transition_analysis/plot_periods.py": {
+      "git_blob_sha1": "1f982e97616c433b2fd46dc4b22c6488534672a7",
+      "size_bytes": 1401,
+      "source_path": "quartile_transition_analysis/plot_periods.py"
+    },
+    "second_round/quartile_transition_analysis/requirements.txt": {
+      "git_blob_sha1": "439a27ad065eef9d831297c3939bd8619745a8f3",
+      "size_bytes": 30,
+      "source_path": "quartile_transition_analysis/requirements.txt"
+    },
+    "second_round/quartile_transition_analysis/results/estimates.csv": {
+      "git_blob_sha1": "efa2711b2d154ff5c0b6c3721540fe70193caff8",
+      "size_bytes": 6670,
+      "source_path": "quartile_transition_analysis/results/estimates.csv"
+    },
+    "second_round/quartile_transition_analysis/results/event_selection.csv": {
+      "git_blob_sha1": "b5e67e0d28632da9911acae3d5a305b26e531402",
+      "size_bytes": 11746,
+      "source_path": "quartile_transition_analysis/results/event_selection.csv"
+    },
+    "second_round/quartile_transition_analysis/results/strict_sjr_estimates.csv": {
+      "git_blob_sha1": "0abe0ea5d1b9db3fda94ffc204d5f348b1522bcd",
+      "size_bytes": 6575,
+      "source_path": "quartile_transition_analysis/results/strict_sjr_estimates.csv"
+    },
+    "second_round/quartile_transition_analysis/results/strict_sjr_events.csv": {
+      "git_blob_sha1": "a15fd4517f322d33da10147538a501594d8b28aa",
+      "size_bytes": 18305,
+      "source_path": "quartile_transition_analysis/results/strict_sjr_events.csv"
+    },
+    "second_round/quartile_transition_analysis/results/summary.json": {
+      "git_blob_sha1": "c3e1c921f34ef3451d9cc548b2c070f11eb54343",
+      "size_bytes": 1097,
+      "source_path": "quartile_transition_analysis/results/summary.json"
+    },
+    "second_round/quartile_transition_analysis/test_analysis.py": {
+      "git_blob_sha1": "5df2b60ef70c9b7c2fca37eec95d1207c573ea2d",
+      "size_bytes": 4291,
+      "source_path": "quartile_transition_analysis/test_analysis.py"
+    },
+    "second_round/quartile_transition_analysis/test_periods.py": {
+      "git_blob_sha1": "558b84bcc43742d7824ff39a404d4276b0403811",
+      "size_bytes": 3226,
+      "source_path": "quartile_transition_analysis/test_periods.py"
+    },
+    "second_round/quartile_transition_official_labels/README.md": {
+      "git_blob_sha1": "ca549462a6755e2547e624825183598b0d1387be",
+      "size_bytes": 8480,
+      "source_path": "quartile_transition_official_labels/README.md"
+    },
+    "second_round/quartile_transition_official_labels/RESULTS.md": {
+      "git_blob_sha1": "61b9155ce4f8d225caf39627f437f7d7df5a2373",
+      "size_bytes": 8171,
+      "source_path": "quartile_transition_official_labels/RESULTS.md"
+    },
+    "second_round/quartile_transition_official_labels/VALIDATION.txt": {
+      "git_blob_sha1": "56f17cb82a57e300e601fe4415df0ffe30716568",
+      "size_bytes": 1244,
+      "source_path": "quartile_transition_official_labels/VALIDATION.txt"
+    },
+    "second_round/quartile_transition_official_labels/analyse_quartile_transitions.py": {
+      "git_blob_sha1": "48192eba56a00c7a4ae1e4a327710d08c0dcbf9b",
+      "size_bytes": 12468,
+      "source_path": "quartile_transition_official_labels/analyse_quartile_transitions.py"
+    },
+    "second_round/quartile_transition_official_labels/requirements.txt": {
+      "git_blob_sha1": "439a27ad065eef9d831297c3939bd8619745a8f3",
+      "size_bytes": 30,
+      "source_path": "quartile_transition_official_labels/requirements.txt"
+    },
+    "second_round/quartile_transition_official_labels/results/estimates.csv": {
+      "git_blob_sha1": "c498dfe4d0b989c8fbd03ab3a48a9c09aef1255e",
+      "size_bytes": 6676,
+      "source_path": "quartile_transition_official_labels/results/estimates.csv"
+    },
+    "second_round/quartile_transition_official_labels/results/event_selection.csv": {
+      "git_blob_sha1": "5c33b284de35ffb36706fe259fb9bfaee6b402a4",
+      "size_bytes": 11947,
+      "source_path": "quartile_transition_official_labels/results/event_selection.csv"
+    },
+    "second_round/quartile_transition_official_labels/results/events.csv": {
+      "git_blob_sha1": "76b6f24d82c9c763ad41891827ac45cc3098b44f",
+      "size_bytes": 25164,
+      "source_path": "quartile_transition_official_labels/results/events.csv"
+    },
+    "second_round/quartile_transition_official_labels/results/strict_sjr_estimates.csv": {
+      "git_blob_sha1": "0ad7deb907fb5fdf675f4cdcf6e7a2ec403a87ad",
+      "size_bytes": 6565,
+      "source_path": "quartile_transition_official_labels/results/strict_sjr_estimates.csv"
+    },
+    "second_round/quartile_transition_official_labels/results/strict_sjr_events.csv": {
+      "git_blob_sha1": "c1b74d9f2d15f9e5b2e4b77524b36c20af41485d",
+      "size_bytes": 13266,
+      "source_path": "quartile_transition_official_labels/results/strict_sjr_events.csv"
+    },
+    "second_round/quartile_transition_official_labels/results/summary.json": {
+      "git_blob_sha1": "61e2a98e7d46576d63f760c199fa2d8a048588e6",
+      "size_bytes": 1013,
+      "source_path": "quartile_transition_official_labels/results/summary.json"
+    },
+    "second_round/quartile_transition_official_labels/test_analysis.py": {
+      "git_blob_sha1": "7407aad6b6a573349bfc3e9c61fc0cccb81627d3",
+      "size_bytes": 3788,
+      "source_path": "quartile_transition_official_labels/test_analysis.py"
+    },
+    "second_round/results_explanation/build_report.py": {
+      "git_blob_sha1": "0f64d72ec082414f688757098538c0c4f3f92f9b",
+      "size_bytes": 50059,
+      "source_path": "results_explanation/build_report.py"
+    },
+    "second_round/run_v1_v2_comparison.py": {
+      "git_blob_sha1": "c75366d3366b0401f841c0155c3c1a7d3c6fc06e",
+      "size_bytes": 864,
+      "source_path": "run_v1_v2_comparison.py"
+    },
+    "second_round/v1_v2_referee_audit/matching_audit/README.md": {
+      "git_blob_sha1": "aca3fece4f987426f042b8f0e3a1a87757ee0498",
+      "size_bytes": 4334,
+      "source_path": "v1_v2_referee_audit/matching_audit/README.md"
+    },
+    "second_round/v1_v2_referee_audit/matching_audit/audit_matching.py": {
+      "git_blob_sha1": "90d9aaf92f949d16ade4a6365849a8e40495689a",
+      "size_bytes": 2907,
+      "source_path": "v1_v2_referee_audit/matching_audit/audit_matching.py"
+    },
+    "second_round/v1_v2_referee_audit/preperiod_independent_check.py": {
+      "git_blob_sha1": "1e6b3edf9379d956e0c996686768b0131dc3ed5b",
+      "size_bytes": 7168,
+      "source_path": "v1_v2_referee_audit/preperiod_independent_check.py"
+    },
+    "second_round/worldwide_volume_benchmark/README.md": {
+      "git_blob_sha1": "39423f38937572e6698dbb5611645a7bd815792c",
+      "size_bytes": 7693,
+      "source_path": "worldwide_volume_benchmark/README.md"
+    },
+    "second_round/worldwide_volume_benchmark/RESULTS.md": {
+      "git_blob_sha1": "a00af37fb9ee86b3e342fbf2422179a2bc33052d",
+      "size_bytes": 5418,
+      "source_path": "worldwide_volume_benchmark/RESULTS.md"
+    },
+    "second_round/worldwide_volume_benchmark/VALIDATION.txt": {
+      "git_blob_sha1": "02d4b90543332e92a64e2295384f49cab224994f",
+      "size_bytes": 1862,
+      "source_path": "worldwide_volume_benchmark/VALIDATION.txt"
+    },
+    "second_round/worldwide_volume_benchmark/check_worldwide_volume.py": {
+      "git_blob_sha1": "41f17294fa7abc695565eaebd95900b88c2ccc82",
+      "size_bytes": 6851,
+      "source_path": "worldwide_volume_benchmark/check_worldwide_volume.py"
+    },
+    "second_round/worldwide_volume_benchmark/journal_bootstrap.py": {
+      "git_blob_sha1": "5e2b4b3ea00eaa51e0c7771c5a6994fac99c8464",
+      "size_bytes": 8093,
+      "source_path": "worldwide_volume_benchmark/journal_bootstrap.py"
+    },
+    "second_round/worldwide_volume_benchmark/results/bootstrap_metadata.json": {
+      "git_blob_sha1": "9e928bb4fc50effac877b7642dffaa59673f4715",
+      "size_bytes": 764,
+      "source_path": "worldwide_volume_benchmark/results/bootstrap_metadata.json"
+    },
+    "second_round/worldwide_volume_benchmark/results/coverage.csv": {
+      "git_blob_sha1": "0fc26f889203a56e30a952a89d6aae1220f5b7b0",
+      "size_bytes": 1520,
+      "source_path": "worldwide_volume_benchmark/results/coverage.csv"
+    },
+    "second_round/worldwide_volume_benchmark/results/local_year_area_calibration.csv": {
+      "git_blob_sha1": "06a6808d527173d2b3ed80c1f900566949a75141",
+      "size_bytes": 21092,
+      "source_path": "worldwide_volume_benchmark/results/local_year_area_calibration.csv"
+    },
+    "second_round/worldwide_volume_benchmark/results/local_year_calibration.csv": {
+      "git_blob_sha1": "1e874f7802b04187527a94b1a5878ca69c33d30d",
+      "size_bytes": 569,
+      "source_path": "worldwide_volume_benchmark/results/local_year_calibration.csv"
+    },
+    "second_round/worldwide_volume_benchmark/results/period_differences_ci.csv": {
+      "git_blob_sha1": "cd281c7c6374a4c9771c8938d1bfe9b11ec72ace",
+      "size_bytes": 1637,
+      "source_path": "worldwide_volume_benchmark/results/period_differences_ci.csv"
+    },
+    "second_round/worldwide_volume_benchmark/results/window_comparisons.csv": {
+      "git_blob_sha1": "9e1316e92afcdb7ffd64023163d5cf2fa3100caa",
+      "size_bytes": 7650,
+      "source_path": "worldwide_volume_benchmark/results/window_comparisons.csv"
+    },
+    "second_round/worldwide_volume_benchmark/results/window_comparisons_ci.csv": {
+      "git_blob_sha1": "2dcb3b524aa521f3d79449424408f3e373bf8b45",
+      "size_bytes": 19257,
+      "source_path": "worldwide_volume_benchmark/results/window_comparisons_ci.csv"
+    },
+    "second_round/worldwide_volume_benchmark/results/year_area_calibration.csv": {
+      "git_blob_sha1": "96a7241c7964f65e92ed0092d1aa6d44327448d6",
+      "size_bytes": 21686,
+      "source_path": "worldwide_volume_benchmark/results/year_area_calibration.csv"
+    },
+    "second_round/worldwide_volume_benchmark/results/year_calibration.csv": {
+      "git_blob_sha1": "237a525b1fd51420e18855d904ff5494264a53d5",
+      "size_bytes": 584,
+      "source_path": "worldwide_volume_benchmark/results/year_calibration.csv"
+    },
+    "second_round/worldwide_volume_benchmark/test_benchmark.py": {
+      "git_blob_sha1": "faf9ee21adc1bcf9c7635edf4cca61275c3f6729",
+      "size_bytes": 2098,
+      "source_path": "worldwide_volume_benchmark/test_benchmark.py"
+    },
+    "second_round/worldwide_volume_benchmark/test_journal_bootstrap.py": {
+      "git_blob_sha1": "4dc0fcd16c84568b31bd9d3429b81622cc82f239",
+      "size_bytes": 2601,
+      "source_path": "worldwide_volume_benchmark/test_journal_bootstrap.py"
+    },
+    "second_round/worldwide_volume_benchmark/validate_saved_results.py": {
+      "git_blob_sha1": "d76dd3434c6dc2806e972bd4f123e8d1cc20d524",
+      "size_bytes": 2359,
+      "source_path": "worldwide_volume_benchmark/validate_saved_results.py"
+    },
+    "second_round/v1_v2_referee_audit/matching_audit/bunching_tools_v2.py": {
+      "git_blob_sha1": "a12e8cd991601c5b7eb607206672589cfa912591",
+      "size_bytes": 84556,
+      "source_path": "V1_V2_Referee_Audit/matching_audit/bunching_tools_v2.py"
+    }
+  }
+}

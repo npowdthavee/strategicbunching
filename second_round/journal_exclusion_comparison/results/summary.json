@@ -1,0 +1,51 @@
+{
+  "seed": 20261119,
+  "bootstrap_seed": 20261120,
+  "bootstrap_replications": 2000,
+  "comparison_sets_requested": 2000,
+  "comparison_sets_valid": 2000,
+  "unique_valid_sets": 1991,
+  "comparison_pools": {
+    "any_fit": {
+      "valid_sets": 2000,
+      "unique_sets": 1991,
+      "percentiles": {
+        "0.025": 11.775990211800444,
+        "0.25": 14.210254924500376,
+        "0.5": 15.862978205219779,
+        "0.75": 17.920184887993116,
+        "0.975": 21.23034493924347
+      },
+      "fraction_at_or_below_focal": 0.0
+    },
+    "mostly_fit": {
+      "valid_sets": 2000,
+      "unique_sets": 1919,
+      "percentiles": {
+        "0.025": 10.880522914289745,
+        "0.25": 13.83756197781932,
+        "0.5": 15.883059728029092,
+        "0.75": 18.03573633644463,
+        "0.975": 22.341692867849368
+      },
+      "fraction_at_or_below_focal": 0.0
+    }
+  },
+  "comparison_set_percentiles": {
+    "0.025": 11.775990211800444,
+    "0.25": 14.210254924500376,
+    "0.5": 15.862978205219779,
+    "0.75": 17.920184887993116,
+    "0.975": 21.23034493924347
+  },
+  "fraction_comparison_sets_at_or_below_focal": 0.0,
+  "fraction_at_or_below_focal_note": "Descriptive fraction from the stated non-uniform comparison-set generator, NOT a randomisation p-value.",
+  "source_clusters": 14079,
+  "focal_removed_articles": 3259,
+  "focal_removed_window": 2613,
+  "input_sha256": {
+    "quartile_transition_analysis/results/journal_year_panel.csv.gz": "04bb9f13f3148c41fc16632cc2f04a6c1915caf5ac790717688d504b8f65cb3d",
+    "baseline_v2_code/bunching_tools.py": "25b33fe20c576f9f2cb916d68a71e8c8fc8745f7c4564661be3fc41e9feec116"
+  },
+  "inference": "Fixed-list joint source-cluster percentile intervals, conditional on selected lists and fixed ranks; 90% valid-draw threshold; pointwise without multiple-testing adjustment."
+}

@@ -1,0 +1,21 @@
+test_field_fraction (test_benchmark.Tests.test_field_fraction) ... ok
+test_half_open_window (test_benchmark.Tests.test_half_open_window) ... ok
+test_local_excludes_target (test_benchmark.Tests.test_local_excludes_target) ... ok
+test_no_double_count_categories (test_benchmark.Tests.test_no_double_count_categories) ... ok
+test_proportional_distribution (test_benchmark.Tests.test_proportional_distribution) ... ok
+test_unsupported_field_missing (test_benchmark.Tests.test_unsupported_field_missing) ... ok
+test_year_counts (test_benchmark.Tests.test_year_counts) ... ok
+test_years_independent (test_benchmark.Tests.test_years_independent) ... ok
+test_zero_thai_journals_retained (test_benchmark.Tests.test_zero_thai_journals_retained) ... ok
+test_batch_matches_single_weights (test_journal_bootstrap.BootstrapTests.test_batch_matches_single_weights) ... ok
+test_interval_quantiles_and_invalid_limit (test_journal_bootstrap.BootstrapTests.test_interval_quantiles_and_invalid_limit) ... ok
+test_no_reference_is_invalid_not_zero (test_journal_bootstrap.BootstrapTests.test_no_reference_is_invalid_not_zero) ... ok
+test_same_journal_weights_across_periods (test_journal_bootstrap.BootstrapTests.test_same_journal_weights_across_periods) ... ok
+test_weighted_matches_explicit_cluster_resampling (test_journal_bootstrap.BootstrapTests.test_weighted_matches_explicit_cluster_resampling) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.219s
+
+OK
+
+Real-data validation: all 60 bootstrap point estimates agree with the original implementation; all 60 percentage intervals independently reproduced from 120,000 saved draw rows; all 20 direct period-difference intervals independently reproduced from paired draws; all 2,000 draws valid for every reported interval. Annual calibration totals and sample reconciliation passed.

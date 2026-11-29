@@ -1,0 +1,7 @@
+country,rank_universe,n,b,excess_pct_expected,sample
+Thailand,quartile_labels,47514.0,0.739575137629969,14.791502752599378,common across all three definitions
+Singapore,quartile_labels,57346.0,1.1542145030085742,23.084290060171487,common across all three definitions
+Malaysia,quartile_labels,83249.0,3.73799483899043,74.75989677980861,common across all three definitions
+Thailand,all_scored_sources,47514.0,-0.152100512536956,-3.042010250739121,common across all three definitions
+Singapore,all_scored_sources,57346.0,-0.4842238944506343,-9.684477889012689,common across all three definitions
+Malaysia,all_scored_sources,83249.0,-0.7835605504244525,-15.671211008489047,common across all three definitions

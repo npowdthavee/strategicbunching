@@ -2,6 +2,14 @@
 
 This repository contains the revised descriptive analysis of publication concentration near journal-quartile boundaries, with Thailand as the primary sample and Singapore and Malaysia as descriptive comparisons. Period and country comparisons do not identify causal effects of publication incentives.
 
+## Second-round R&R analyses (November 2026)
+
+The additional analyses addressing the second-round **Scientometrics** referees are in [`second_round/`](second_round/README.md). They include original v1/v2 reconciliation, worldwide journal-volume benchmarks, matched journal-exclusion comparisons, within-journal quartile-transition analyses, and an independent SCImago disciplinary-classification audit. The attempted author-affiliation retrieval notebook is retained for transparency but **did not retrieve usable author lists**.
+
+The original v2 notebook and `bunching_tools.py` remain unchanged; their Git hashes match the dated handover. The added source files, offline tests and compact result tables are accompanied by [a 108-file integrity manifest](second_round/source_hashes.json) and [a verifier](second_round/verify_source_hashes.py). The raw Thai Scopus CSVs, annual ranking files, and large saved intermediate panels are **not** committed to this public repository. See the second-round guide for input preparation, exact commands, stored validation results and the limitations on Singaporean and Malaysian reproducibility.
+
+The new analyses are descriptive. In particular, journal-level bootstrap intervals are substantially wider than paper-level intervals, and neither the worldwide-volume check nor the transitions identifies responses to Thailand's 2019 reform. Historical manuscript, planning and figure-numbering references below may predate the second-round revision.
+
 ## Repository files
 
 | File | Purpose |
@@ -119,7 +127,7 @@ The substantive question is concentration immediately inside a potentially rewar
 
 These outputs are also copied into `outputs/manuscript`, indexed in the exhibit manifest and included in `revision_results.zip`. Existing numbered figures remain available. Historical reward exposure is unobserved; Q2 is an additional potentially rewarded boundary, not a placebo. A spike, total window excess, a temporal change and a causal incentive response are different claims.
 
-Paper inference is primary; journal inference is retained only as supplementary robustness. The standard residual bootstrap discussed in conversation is not implemented in this update. Official quartile labels and continuous percentile construction are unchanged from quartile-label-primary-v1. Malaysia remains exploratory. No expenditure or welfare estimate is restored.
+The historical baseline pipeline reports paper-bootstrap intervals as primary and journal-bootstrap intervals as supplementary. In the second-round revision, journal-level uncertainty receives greater emphasis because within-journal dependence materially affects precision. The standard residual bootstrap discussed in conversation is not implemented in this update. Official quartile labels and continuous percentile construction are unchanged from quartile-label-primary-v1. Malaysia remains exploratory. No expenditure or welfare estimate is restored.
 
 ## Journal uncertainty update (paper-primary-v4)
 

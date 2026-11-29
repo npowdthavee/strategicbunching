@@ -1,0 +1,19 @@
+test_distinct_nearest_volume_matches (test_exclusions.Tests.test_distinct_nearest_volume_matches) ... ok
+test_exclusion_refits_benchmark (test_exclusions.Tests.test_exclusion_refits_benchmark) ... ok
+test_fitter_matches_frozen (test_exclusions.Tests.test_fitter_matches_frozen) ... ok
+test_half_open_histogram_and_endpoint (test_exclusions.Tests.test_half_open_histogram_and_endpoint) ... ok
+test_infeasible_matching_raises (test_exclusions.Tests.test_infeasible_matching_raises) ... ok
+test_intervals_suppress_unstable (test_exclusions.Tests.test_intervals_suppress_unstable) ... ok
+test_invalid_fits_not_coerced (test_exclusions.Tests.test_invalid_fits_not_coerced) ... ok
+test_joint_bootstrap_identical_exclusions (test_exclusions.Tests.test_joint_bootstrap_identical_exclusions) ... Bootstrap 64/100
+ok
+test_random_assignment_respects_caliper_unique (test_exclusions.Tests.test_random_assignment_respects_caliper_unique) ... ok
+test_selection_ignores_window_counts (test_exclusions.Tests.test_selection_ignores_window_counts) ... ok
+test_weighted_histogram_equals_duplicated_journals (test_exclusions.Tests.test_weighted_histogram_equals_duplicated_journals) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.078s
+
+OK
+
+Real-data validation passed: all fixed fits independently reproduced by journal-year row filtering and the frozen v2 polynomial routine; all saved fixed-list, reduction and paired-difference intervals reconstructed from draws; all 4,000 comparison sets satisfy uniqueness/nonfocal/fit-range rules; 20 evenly spaced comparison-set fits independently reproduced. Original pooled and focal point estimates reproduced by the main run.

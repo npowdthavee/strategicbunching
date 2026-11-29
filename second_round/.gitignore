@@ -1,0 +1,6 @@
+_work/
+**/__pycache__/
+**/.ipynb_checkpoints/
+.env
+*.pem
+api_keys*

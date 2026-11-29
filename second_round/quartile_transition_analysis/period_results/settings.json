@@ -1,0 +1,37 @@
+{
+  "periods": {
+    "2016-2019": [
+      2016,
+      2019
+    ],
+    "2020-2025": [
+      2020,
+      2025
+    ]
+  },
+  "event_years": {
+    "2016-2019": [
+      2017,
+      2018
+    ],
+    "2020-2025": [
+      2021,
+      2022,
+      2023,
+      2024
+    ]
+  },
+  "relative_years": [
+    -1,
+    0,
+    1
+  ],
+  "primary_horizon": 1,
+  "controls": 5,
+  "min_prior_thai_articles": 1,
+  "caliper_RMS_SD": 2,
+  "strict_prior_sjr_caliper": 0.25,
+  "ranking_definition": "v2_reconstructed_best_category_quartile_labels_universe",
+  "panel_sha256": "04bb9f13f3148c41fc16632cc2f04a6c1915caf5ac790717688d504b8f65cb3d",
+  "inference": "Joint event-FE slopes with journal-cluster sandwich; conditional on matches; post-pre includes covariance from journals reused across periods; exploratory, no multiple-testing adjustment."
+}

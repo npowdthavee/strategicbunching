@@ -1,0 +1,11 @@
+{
+  "eligible_matched_journal_years": 48693,
+  "journal_years_multiple_granular_categories": 36449,
+  "journal_years_multiple_granular_categories_pct": 74.855,
+  "paper_records_multiple_granular_categories": 121188,
+  "paper_records_multiple_granular_categories_pct": 69.333,
+  "papers_in_sources_multiple_broad_areas": 94184,
+  "papers_in_sources_multiple_broad_areas_pct": 53.884,
+  "unique_journals": 14079,
+  "journals_ever_both_H4_groups": 692
+}

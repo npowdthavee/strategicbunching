@@ -1,0 +1,5 @@
+original_query_group,both,group_A_only,group_B_only,neither,All
+group_A_query,109,720,3,2,834
+group_B_query,125,1,5413,11,5550
+other_query,108,1753,4304,3559,9724
+All,342,2474,9720,3572,16108
