@@ -1,0 +1,4 @@
+original_query_group,both,group_A_only,group_B_only,neither,unmapped,All
+group_A_query,0,11043,844,1114,0,13001
+group_B_query,2,1139,43452,10406,2,55001
+All,2,12182,44296,11520,2,68002
