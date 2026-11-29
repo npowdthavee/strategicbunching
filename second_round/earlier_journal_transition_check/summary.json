@@ -1,0 +1,20 @@
+{
+  "country": "Thailand",
+  "matched_articles": 174790,
+  "unique_input_articles": 183419,
+  "ranking_definition": "Official annual SJR Best Quartile; not reconstructed percentiles",
+  "sustainability_transition_year": 2020,
+  "sustainability_growth_2019_2020_pct": 72.72727272727273,
+  "sustainability_world_growth_2019_2020_pct": 46.8715545755237,
+  "sustainability_growth_2019_2022_pct": 504.54545454545456,
+  "sustainability_world_growth_2019_2022_pct": 133.39305402425578,
+  "all_official_transitions_2017_2024": 7476,
+  "transitions_with_any_thai_in_previous_or_transition_year": 1946,
+  "transitions_with_at_least_20_prior_thai_articles": 19,
+  "positive_count_changes_in_that_subset": 11,
+  "positive_world_relative_changes_in_that_subset": 9,
+  "median_thai_count_pct_change_in_that_subset": 4.761904761904767,
+  "median_thai_world_rate_pct_change_in_that_subset": 0.38986955921433974,
+  "inference": "Descriptive only; no statistical significance or causal effect estimated.",
+  "valid_world_relative_changes_in_that_subset": 18
+}
