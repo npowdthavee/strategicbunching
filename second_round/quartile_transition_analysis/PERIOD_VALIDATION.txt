@@ -1,0 +1,14 @@
+test_event_shift_invariance (test_periods.PeriodTests.test_event_shift_invariance) ... ok
+test_full_dummy_joint_covariance (test_periods.PeriodTests.test_full_dummy_joint_covariance) ... ok
+test_known_difference (test_periods.PeriodTests.test_known_difference) ... ok
+test_matching_containment_and_zeros (test_periods.PeriodTests.test_matching_containment_and_zeros) ... ok
+test_missing_rank (test_periods.PeriodTests.test_missing_rank) ... ok
+test_period_windows (test_periods.PeriodTests.test_period_windows) ... ok
+test_reversal (test_periods.PeriodTests.test_reversal) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.099s
+
+OK
+
+Real-data validation: all windows contained in assigned periods; 16 direct event-average contrasts reproduce joint regression coefficients to 1e-12.
