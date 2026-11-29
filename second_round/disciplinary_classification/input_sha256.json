@@ -1,0 +1,50 @@
+{
+  "papers_thailand.csv": {
+    "sha256": "e41a993c2d00bfd4267f32601e7a7765d2f4fb25ea2da58fab4a853c37990342",
+    "bytes": 22857638
+  },
+  "scimagojr 2016.csv": {
+    "sha256": "4aa5551420f4066e1f91dd9df4a695fdffbcce988c778c336f8454b9f7f5c313",
+    "bytes": 11653297
+  },
+  "scimagojr 2017.csv": {
+    "sha256": "610284f8dba20c05add7e32dfd22265949e70e45718b1e7edb8bbe8621c2aa4c",
+    "bytes": 11960324
+  },
+  "scimagojr 2018.csv": {
+    "sha256": "1c518c96ddc4fbfc87d786fdee7b5649aed08cd1a2c15160185541b94c46a581",
+    "bytes": 11769260
+  },
+  "scimagojr 2019.csv": {
+    "sha256": "03777bf3582f023246c95412098a3158025f8a821cf2731ec023f3531abaf14d",
+    "bytes": 11960744
+  },
+  "scimagojr 2020.csv": {
+    "sha256": "45798d9f6fd9b914a451c65de1900df51b488264e7d5017c643e49cccd1d6c6c",
+    "bytes": 13023862
+  },
+  "scimagojr 2021.csv": {
+    "sha256": "05b97fa3077c8b3362e6239fc3cd711172cca7c03fd11a42ff57373e9953c93e",
+    "bytes": 10965814
+  },
+  "scimagojr 2022.csv": {
+    "sha256": "7469d62d780ddb3d609cef30434be70d1bbffe4883b2077f143066cad67517a2",
+    "bytes": 11077860
+  },
+  "scimagojr 2023.csv": {
+    "sha256": "f533cbea6ef19aa273d87b2910aea45a3ba3b2d6d711935aca9d10f4d9c0ae06",
+    "bytes": 11178302
+  },
+  "scimagojr 2024.csv": {
+    "sha256": "11e8d1bb771f86b896ee45b41900bba5b4d57f46d99d3695941bedb1ce40e5a8",
+    "bytes": 11249655
+  },
+  "scimagojr 2025.csv": {
+    "sha256": "ead12360e11e9ebc2f4eb7280315540d0bfac69897f9f3b722ebe5039c43d523",
+    "bytes": 11248204
+  },
+  "bunching_tools.py": {
+    "sha256": "25b33fe20c576f9f2cb916d68a71e8c8fc8745f7c4564661be3fc41e9feec116",
+    "bytes": 84556
+  }
+}
