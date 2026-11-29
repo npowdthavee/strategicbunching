@@ -2,6 +2,10 @@
 
 This repository contains the revised descriptive analysis of publication concentration near journal-quartile boundaries, with Thailand as the primary sample and Singapore and Malaysia as descriptive comparisons. Period and country comparisons do not identify causal effects of publication incentives.
 
+## New H4 disciplinary-classification sensitivity (29 November 2026)
+
+The additional [H4 sensitivity notebook, reproducible Python script, and 2,000-bootstrap results](second_round/disciplinary_classification/README.md) compare the original preregistered Scopus query groups with two journal-based classifications independent of Scopus retrieval order: exclusive SCImago broad areas and the area associated with each journal's best reconstructed percentile. Both substantially change point estimates, but **journal-level 95% confidence intervals for all three between-group differences include zero**. The results appear as **Appendix Table A1** in the revised manuscript. This is an exploratory classification analysis, not evidence of discipline-specific incentive responses.
+
 ## Second-round R&R analyses (November 2026)
 
 The additional analyses addressing the second-round **Scientometrics** referees are in [`second_round/`](second_round/README.md). They include original v1/v2 reconciliation, worldwide journal-volume benchmarks, matched journal-exclusion comparisons, within-journal quartile-transition analyses, and an independent SCImago disciplinary-classification audit. The attempted author-affiliation retrieval notebook is retained for transparency but **did not retrieve usable author lists**.
