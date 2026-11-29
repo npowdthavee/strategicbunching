@@ -6,7 +6,7 @@ This directory documents analyses added for the second revise-and-resubmit. It i
 
 The baseline `analysis_notebook.ipynb` and `bunching_tools.py` in the main repository exactly match the handover's `baseline_v2_code/` copies (Git blob SHAs `bb152285846544594270fc7ec951f7c3f1dd65e3` and `a12e8cd991601c5b7eb607206672589cfa912591`).
 
-The original second-round **source scripts, notebooks, tests, methods notes and selected small results are now mirrored byte for byte in this repository**. Run `python second_round/verify_source_hashes.py` to check their 107 source hashes against `source_hashes.json`. The accompanying handover ZIP is not public: it supplies the raw Thai Scopus records, 2015–2025 SCImago files and larger saved intermediate panels needed for the exact reruns. The notebooks in `second_round/notebooks/` are convenient launchers and validators, while the original analytical scripts are readable in the matching directories. Public source-code availability does not imply public availability of the underlying licensed data.
+The original second-round **source scripts, notebooks, tests, methods notes and selected small results are now mirrored byte for byte in this repository**. Run `python second_round/verify_source_hashes.py` to check their 108 source hashes against `source_hashes.json`. The accompanying handover ZIP is not public: it supplies the raw Thai Scopus records, 2015–2025 SCImago files and larger saved intermediate panels needed for the exact reruns. The notebooks in `second_round/notebooks/` are convenient launchers and validators, while the original analytical scripts are readable in the matching directories. Public source-code availability does not imply public availability of the underlying licensed data.
 
 The user has not supplied the raw Singaporean or Malaysian publication CSVs. Their existing estimates can be examined in saved reports but cannot be freshly reproduced from this handover.
 
@@ -72,7 +72,7 @@ The notebooks under `second_round/notebooks/` provide executable entry points fo
 python second_round/verify_source_hashes.py
 ```
 
-This checks the source copies against the 107-file Git blob manifest, including the recovered v1 and author-API notebooks. It does not rerun the empirical analyses. Saved validation logs and compact results are included, while large panels and bootstrap-draw files remain in the local handover ZIP.
+This checks the source copies against the 108-file Git blob manifest, including the recovered v1 and author-API notebooks. It does not rerun the empirical analyses. Saved validation logs and compact results are included, while large panels and bootstrap-draw files remain in the local handover ZIP.
 
 ## Interpretive limits
 
