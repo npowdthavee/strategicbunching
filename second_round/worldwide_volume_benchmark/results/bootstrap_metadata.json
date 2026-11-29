@@ -1,0 +1,12 @@
+{
+  "replications": 2000,
+  "seed": 20261118,
+  "journals": 32458,
+  "method": "Journal-cluster nonparametric percentile bootstrap, 2.5th and 97.5th percentiles",
+  "unit": "SCImago source_id; eligible observed years retained together",
+  "sampling_universe": "All eligible worldwide journals, including journals with zero Thai articles",
+  "calibration": "Re-estimated in each replication using the same weights for Thai and worldwide counts",
+  "period_difference": "Post minus pre percentage excess in each shared replication",
+  "fixed": "v2 percentiles, subject areas, eligibility rules and observed time span",
+  "invalid": "No ratio when expected count is zero or a target field lacks calibration support; intervals withheld if fewer than 95% draws valid"
+}
