@@ -1,0 +1,40 @@
+{
+  "reference_n": 174790,
+  "original_h4_n": 68002,
+  "best_area_counts": {
+    "A": 17585,
+    "B": 65687,
+    "outside": 91513,
+    "unmapped": 3,
+    "both": 2
+  },
+  "broad_area_counts": {
+    "A": 20163,
+    "B": 91537,
+    "outside": 57993,
+    "both": 5097
+  },
+  "mapping": {
+    "granular_categories": 310,
+    "consistently_mapped_categories": 306,
+    "categories_with_conflicting_single_area_evidence": 0,
+    "categories_without_single_area_evidence": 4,
+    "tied_best_category_journal_years": 572
+  },
+  "bootstrap": 2000,
+  "seed": 20261129,
+  "specification": {
+    "cutoff": 75,
+    "width": 5,
+    "fit": [
+      60,
+      90
+    ],
+    "degree": 4,
+    "bin_width": 1,
+    "extra_exclude": [],
+    "measure_width": null
+  },
+  "inference": "pointwise joint bootstrap with original paper- and journal-level resampling; polynomial refitted algebraically; group, contrast, and paired reclassification change intervals",
+  "interpretation": "exploratory, no substitute for registered H4; broad-area exclusivity is outcome-independent; best-category group is linked to outcome rank"
+}

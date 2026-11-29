@@ -62,7 +62,7 @@ python validate_audit.py
 python assess_scimago_overlap.py
 ```
 
-The script expects an `input/` directory with `raw_data/` and `baseline_v2_code/`; the restore command creates a symlink where supported. This audit **does not** rerun H4 using the alternative classification. It measures journal-area overlap and the mismatch between the assigned subject-query group and the best-category running variable.
+The script expects an `input/` directory with `raw_data/` and `baseline_v2_code/`; the restore command creates a symlink where supported. The original classification feasibility audit **does not** by itself rerun H4; the new re-estimation notebook and script described below do. It measures journal-area overlap and the mismatch between the assigned subject-query group and the best-category running variable.
 
 ## Notebook launchers and source integrity
 
@@ -73,6 +73,12 @@ python second_round/verify_source_hashes.py
 ```
 
 This checks the source copies against the 108-file Git blob manifest, including the recovered v1 and author-API notebooks. It does not rerun the empirical analyses. Saved validation logs and compact results are included, while large panels and bootstrap-draw files remain in the local handover ZIP.
+
+## Newly completed H4 classification re-estimation (29 November 2026)
+
+In addition to the original diagnostic audit, the complete [H4 re-estimation source, notebook, tests and results](disciplinary_classification/README.md) is available. The notebook is `second_round/disciplinary_classification/H4_Alternative_Disciplinary_Classification.ipynb`. It runs the original registered subject-query comparison and two alternative journal-based classifications with 2,000 paper and journal-bootstrap replications, plus paired intervals for the changes caused by reassignment. This corresponds to **Appendix Table A1**. Source and saved output are publicly accessible; raw Scopus and annual SCImago inputs remain local. Five H4 unit tests passed.
+
+The alternative point estimates differ markedly, but their journal-bootstrap between-group confidence intervals all include zero. The newer best-category reassignment is explicitly tied to the category generating the running variable, so the result is sensitivity evidence, not a confirmatory substitute for the preregistered H4 test.
 
 ## Interpretive limits
 
