@@ -1,0 +1,6 @@
+Validation completed 18 November 2026.
+- 21 offline tests passed (parsing, missingness, multiple affiliations, identity checks, access errors, quota handling, pagination, persistent cache and end-to-end resuming).
+- Every notebook code cell parses successfully.
+- Embedded notebook support code executes without API calls or credential prompts.
+- The actual Thai input CSV loads as 183,419 unique valid publication IDs.
+- No live authenticated Elsevier request was performed. User-specific access remains unverified until the pilot.
