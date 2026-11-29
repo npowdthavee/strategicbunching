@@ -1,0 +1,31 @@
+comparison,source_id,title,world_total,world_years_positive,years,all_journal,thai_total,fit_total,window_total,focal
+focal_five,21100240100,Sustainability (Switzerland),96605,10,10,True,1057.0,1057.0,970.0,True
+focal_five,21100828963,ACS Omega,30808,10,10,True,564.0,564.0,548.0,True
+focal_five,26370,Molecules,53850,10,10,True,635.0,635.0,461.0,True
+focal_five,28520,Journal of High Energy Physics,23769,10,10,True,618.0,618.0,319.0,True
+focal_five,62932,Energies,57671,10,10,True,385.0,385.0,315.0,True
+top5_thai,21100200805,Scientific Reports,246427,10,10,True,3037.0,1270.0,0.0,False
+top5_thai,17780,Journal of the Medical Association of Thailand,3241,10,10,True,2875.0,0.0,0.0,False
+top5_thai,10600153309,PLOS ONE,173410,10,10,True,2076.0,1792.0,0.0,False
+top5_thai,21100240100,Sustainability (Switzerland),96605,10,10,True,1057.0,1057.0,970.0,True
+top5_thai,21100374601,IEEE Access,102341,10,10,True,1013.0,1013.0,102.0,False
+matched_all,21100374601,IEEE Access,102341,10,10,True,1013.0,1013.0,102.0,False
+matched_all,54222,Polymers,29380,10,10,True,576.0,576.0,245.0,False
+matched_all,21100197000,Engineering Journal,952,10,10,True,628.0,0.0,0.0,False
+matched_all,21100902105,International Journal of Agricultural Technology,1324,8,8,True,617.0,0.0,0.0,False
+matched_all,23093,Southeast Asian Journal of Tropical Medicine and Public Health,822,10,10,True,399.0,0.0,0.0,False
+matched_fit,21100374601,IEEE Access,102341,10,10,True,1013.0,1013.0,102.0,False
+matched_fit,54222,Polymers,29380,10,10,True,576.0,576.0,245.0,False
+matched_fit,21100777184,Agriculture and Natural Resources,945,10,10,True,627.0,57.0,0.0,False
+matched_fit,40173,Asian Pacific Journal of Cancer Prevention,5827,10,10,True,609.0,146.0,0.0,False
+matched_fit,21100830702,Mathematics,25153,10,10,True,400.0,280.0,0.0,False
+matched_fit_dominant,21100374601,IEEE Access,102341,10,10,True,1013.0,1013.0,102.0,False
+matched_fit_dominant,21100898636,Foods,23257,10,10,True,528.0,301.0,13.0,False
+matched_fit_dominant,21100199840,RSC Advances,50727,10,10,True,522.0,522.0,269.0,False
+matched_fit_dominant,54222,Polymers,29380,10,10,True,576.0,576.0,245.0,False
+matched_fit_dominant,21100830702,Mathematics,25153,10,10,True,400.0,280.0,0.0,False
+top5_world,21100200805,Scientific Reports,246427,10,10,True,3037.0,1270.0,0.0,False
+top5_world,10600153309,PLOS ONE,173410,10,10,True,2076.0,1792.0,0.0,False
+top5_world,21100374601,IEEE Access,102341,10,10,True,1013.0,1013.0,102.0,False
+top5_world,25879,International Journal of Molecular Sciences,98382,10,10,True,470.0,18.0,0.0,False
+top5_world,21100240100,Sustainability (Switzerland),96605,10,10,True,1057.0,1057.0,970.0,True
