@@ -1,14 +1,18 @@
 # Second-round Scientometrics reproducibility
 
-This directory documents analyses added for the second revise-and-resubmit. It is separate from the baseline v2 notebook in the repository root. **No existing analysis notebook or module has been overwritten.**
+This directory documents analyses added for the second revise-and-resubmit. It is separate from the baseline v2 notebook in the repository root. The baseline analytical notebook and module remain unchanged. Notebook author metadata was anonymised without changing its code.
 
 ## Status and data availability
 
 The baseline `analysis_notebook.ipynb` and `bunching_tools.py` in the main repository exactly match the handover's `baseline_v2_code/` copies (Git blob SHAs `bb152285846544594270fc7ec951f7c3f1dd65e3` and `a12e8cd991601c5b7eb607206672589cfa912591`).
 
-The original second-round **source scripts, notebooks, tests, methods notes and selected small results are now mirrored byte for byte in this repository**. Run `python second_round/verify_source_hashes.py` to check their 108 source hashes against `source_hashes.json`. The accompanying handover ZIP is not public: it supplies the raw Thai Scopus records, 2015–2025 SCImago files and larger saved intermediate panels needed for the exact reruns. The notebooks in `second_round/notebooks/` are convenient launchers and validators, while the original analytical scripts are readable in the matching directories. Public source-code availability does not imply public availability of the underlying licensed data.
+The original second-round source scripts, notebooks, tests, methods notes and selected small results are mirrored here, with documented metadata and documentation updates. Run `python second_round/verify_source_hashes.py` to check their 108 source hashes against `source_hashes.json`. The accompanying handover ZIP is not public: it supplies the raw Thai Scopus records, 2015–2025 SCImago files and larger saved intermediate panels needed for the exact reruns. The notebooks in `second_round/notebooks/` are convenient launchers and validators, while the original analytical scripts are readable in the matching directories. Public source-code availability does not imply public availability of the underlying licensed data.
 
-The user has not supplied the raw Singaporean or Malaysian publication CSVs. Their existing estimates can be examined in saved reports but cannot be freshly reproduced from this handover.
+The Singapore and Malaysia raw publication CSVs were subsequently recovered and used in the three-country audit. The final matched counts are Thailand 174,790, Singapore 170,179 and Malaysia 255,055. The three-country audit reproduced all 18 original and revised country-period endpoints. These licensed CSVs are not published here; obtain the dated local inputs separately.
+
+## Final exhibit numbering and newer entry points
+
+Use [FINAL_EXHIBITS.md](FINAL_EXHIBITS.md) for the current manuscript mapping and local-input commands. [APPENDIX_A1_A6.md](APPENDIX_A1_A6.md) documents Table A1 and Figure A6; [COMPARE_V1_V2.md](COMPARE_V1_V2.md) documents the three-country audit. Historical notebook output filenames are not final manuscript numbers.
 
 ## Setup
 
@@ -66,7 +70,7 @@ The script expects an `input/` directory with `raw_data/` and `baseline_v2_code/
 
 ## Notebook launchers and source integrity
 
-The notebooks under `second_round/notebooks/` provide executable entry points for the restored analyses and their tests. They run the handover versions of the scripts to keep the original input paths and frozen results, while the identically hashed source scripts are also present in this repository for inspection. Execute the notebooks only after the setup above.
+The notebooks under `second_round/notebooks/` provide executable entry points for the restored analyses and their tests. They run the handover versions of the scripts to keep the original input paths and frozen results, while the source scripts are also present in this repository for inspection. Execute the notebooks only after the setup above.
 
 ```bash
 python second_round/verify_source_hashes.py
@@ -82,4 +86,4 @@ The alternative point estimates differ markedly, but their journal-bootstrap bet
 
 ## Interpretive limits
 
-The primary Thai v2 sample has 174,790 matched publications. The reference estimator fits a fourth-order polynomial on 60–90, excludes 70–80 **from the fit**, and measures excess in [75,80). Journal-bootstrap uncertainty is much wider than paper-bootstrap uncertainty. The country and period comparisons are descriptive. The supplementary journal-transition and worldwide-volume exercises do not identify the causal effect of the 2019 reform or researchers' motives. The original registered specification still requires a dedicated sensitivity analysis.
+The primary Thai v2 sample has 174,790 matched publications. The reference estimator fits a fourth-order polynomial on 60–90, excludes 70–80 **from the fit**, and measures excess in [75,80). Journal-bootstrap uncertainty is much wider than paper-bootstrap uncertainty. The country and period comparisons are descriptive. The supplementary journal-transition and worldwide-volume exercises do not identify the causal effect of the 2019 reform or researchers' motives. A dedicated fifth-order full-range polynomial sensitivity using the revised running variable is now available in `registered_fit_sensitivity.py`. It does not reproduce the unobserved registered primary-ASJC classification.
