@@ -47,7 +47,9 @@ SUBJECT_AREAS = {
 COLUMNS = ["scopus_paper_id", "first_author", "affil_country",
            "journal", "issn", "eissn", "year", "subject_code", "subject_area"]
 
-BASE_DIR = "/Users/nattavudhpowdthavee/Documents"
+# Select a local output directory; never commit downloaded publication data.
+BASE_DIR = os.environ.get("SCOPUS_OUTPUT_DIR", os.path.join(os.getcwd(), "raw_data"))
+os.makedirs(BASE_DIR, exist_ok=True)
 
 def get_output_file(country):
     return os.path.join(BASE_DIR, f"papers_{country.lower()}.csv")
