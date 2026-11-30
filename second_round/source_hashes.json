@@ -1,10 +1,13 @@
 {
-  "note": "Exact raw-byte Git blob hashes of 108 source files imported from 19 November handover and later SCImago audit. Excludes new convenience notebooks and documentation.",
+  "note": "Git blob hashes of 108 imported source files as currently released. Intentionally revised documentation and anonymised notebook metadata/checksum retain the archived hashes in separate fields. Excludes newer entry points and documentation.",
   "sources": {
     "second_round/COMPARE_V1_V2.md": {
-      "git_blob_sha1": "2f1a64b06b764aac900a2c71baaf30bd30ad7112",
-      "size_bytes": 5555,
-      "source_path": "COMPARE_V1_V2.md"
+      "git_blob_sha1": "b6603f361e14abb4e0dec7892338ce3d4e21a88f",
+      "size_bytes": 6200,
+      "source_path": "COMPARE_V1_V2.md",
+      "archived_git_blob_sha1": "2f1a64b06b764aac900a2c71baaf30bd30ad7112",
+      "archived_size_bytes": 5555,
+      "change_reason": "Updated documentation after recovery of regional inputs"
     },
     "second_round/author_affiliation_retrieval/README.md": {
       "git_blob_sha1": "1cd1e0df8103a3d6c93a9e049f681c6a583bb6e1",
@@ -12,14 +15,20 @@
       "source_path": "author_affiliation_retrieval/README.md"
     },
     "second_round/author_affiliation_retrieval/SHA256.json": {
-      "git_blob_sha1": "08b9ca6a581030662330ec90d16df95c54bfc6d2",
+      "git_blob_sha1": "8740036bf0124d98b9bb06138dba454f10958071",
       "size_bytes": 478,
-      "source_path": "author_affiliation_retrieval/SHA256.json"
+      "source_path": "author_affiliation_retrieval/SHA256.json",
+      "archived_git_blob_sha1": "08b9ca6a581030662330ec90d16df95c54bfc6d2",
+      "archived_size_bytes": 478,
+      "change_reason": "Anonymised notebook metadata or refreshed its checksum"
     },
     "second_round/author_affiliation_retrieval/Scopus_Affiliation_Retrieval.ipynb": {
-      "git_blob_sha1": "8197af429418257f3e53437d26b8851a53946b21",
-      "size_bytes": 47716,
-      "source_path": "author_affiliation_retrieval/Scopus_Affiliation_Retrieval.ipynb"
+      "git_blob_sha1": "441bcebdc0cc56f82dd44c47ba6f0fa65cc7226e",
+      "size_bytes": 47712,
+      "source_path": "author_affiliation_retrieval/Scopus_Affiliation_Retrieval.ipynb",
+      "archived_git_blob_sha1": "8197af429418257f3e53437d26b8851a53946b21",
+      "archived_size_bytes": 47716,
+      "change_reason": "Anonymised notebook metadata or refreshed its checksum"
     },
     "second_round/author_affiliation_retrieval/VALIDATION.txt": {
       "git_blob_sha1": "9ba9d6df9217e74811b103bc3bac1283c2c973d2",
