@@ -2,6 +2,10 @@
 
 This repository contains the revised descriptive analysis of publication concentration near journal-quartile boundaries, with Thailand as the primary sample and Singapore and Malaysia as descriptive comparisons. Period and country comparisons do not identify causal effects of publication incentives.
 
+## Current revision: reproduction entry points
+
+See [the final exhibit map](second_round/FINAL_EXHIBITS.md), [Table A1 and Figure A6 instructions](second_round/APPENDIX_A1_A6.md), [the three-country V1–V2 audit](second_round/COMPARE_V1_V2.md), and [the second-round setup guide](second_round/README.md). The older Thailand-only audit is retained for provenance. No manuscript copies or licensed raw records are included in the current tree.
+
 ## New H4 disciplinary-classification sensitivity (29 November 2026)
 
 The additional [H4 sensitivity notebook, reproducible Python script, and 2,000-bootstrap results](second_round/disciplinary_classification/README.md) compare the original preregistered Scopus query groups with two journal-based classifications independent of Scopus retrieval order: exclusive SCImago broad areas and the area associated with each journal's best reconstructed percentile. Both substantially change point estimates, but **journal-level 95% confidence intervals for all three between-group differences include zero**. The results appear as **Appendix Table A1** in the revised manuscript. This is an exploratory classification analysis, not evidence of discipline-specific incentive responses.
@@ -10,9 +14,9 @@ The additional [H4 sensitivity notebook, reproducible Python script, and 2,000-b
 
 The additional analyses addressing the second-round **Scientometrics** referees are in [`second_round/`](second_round/README.md). They include original v1/v2 reconciliation, worldwide journal-volume benchmarks, matched journal-exclusion comparisons, within-journal quartile-transition analyses, and an independent SCImago disciplinary-classification audit. The attempted author-affiliation retrieval notebook is retained for transparency but **did not retrieve usable author lists**.
 
-The original v2 notebook and `bunching_tools.py` remain unchanged; their Git hashes match the dated handover. The added source files, offline tests and compact result tables are accompanied by [a 108-file integrity manifest](second_round/source_hashes.json) and [a verifier](second_round/verify_source_hashes.py). The raw Thai Scopus CSVs, annual ranking files, and large saved intermediate panels are **not** committed to this public repository. See the second-round guide for input preparation, exact commands, stored validation results and the limitations on Singaporean and Malaysian reproducibility.
+The original v2 notebook and `bunching_tools.py` remain unchanged; their Git hashes match the dated handover. The added source files, offline tests and compact result tables are accompanied by [a 108-file integrity manifest](second_round/source_hashes.json) and [a verifier](second_round/verify_source_hashes.py). The raw Scopus CSVs for all three countries, annual ranking files, and large saved intermediate panels are **not** committed to this public repository. See the second-round guide for input preparation, exact commands, stored validation results and the local input requirements for all three countries.
 
-The new analyses are descriptive. In particular, journal-level bootstrap intervals are substantially wider than paper-level intervals, and neither the worldwide-volume check nor the transitions identifies responses to Thailand's 2019 reform. Historical manuscript, planning and figure-numbering references below may predate the second-round revision.
+The new analyses are descriptive. In particular, journal-level bootstrap intervals are substantially wider than paper-level intervals, and neither the worldwide-volume check nor the transitions identifies responses to Thailand's 2019 reform. Historical planning and figure-numbering references below may predate the second-round revision. The current exhibit map in the second-round guide takes precedence.
 
 ## Repository files
 
@@ -28,13 +32,12 @@ The new analyses are descriptive. In particular, journal-level bootstrap interva
 | `BOUNDARY_UPDATE.md` | Development notes on boundary and inference updates |
 | `MANUSCRIPT_ANALYSIS_PLAN.md` | Earlier planning document; not the final manuscript or exhibit numbering |
 | `scopus_datapull.py` | Original collection script, retained for provenance |
-| `Manuscript_21May.pdf` | Original manuscript, retained for historical reference; superseded by the revised analysis |
 
-Raw publication records and annual ranking CSVs are not included. Use your existing input data; updating the analysis does not require another Scopus collection run. The study was preregistered, with implementation changes and additional exploratory checks documented in the manuscript's Appendix A1. Historical output filenames and development plans do not necessarily match final manuscript numbering or the subset of analyses reported.
+Raw publication records and annual ranking CSVs are not included. Use your existing input data; updating the analysis does not require another Scopus collection run. The study was preregistered, with implementation changes and additional exploratory checks documented in the manuscript's Appendix A9. Historical output filenames and development plans do not necessarily match final manuscript numbering or the subset of analyses reported.
 
 Install the analysis environment with `pip install -r requirements.txt`. The retained collection script is separate from this workflow and may require additional dependencies and Scopus credentials.
 
-## Appendix Figure A7: official Q1 boundary check
+## Appendix Figure A6: official Q1 boundary check (historical notebook filename A7)
 
 Run `Appendix_Figure_A7_Official_Q1_Boundary.ipynb` separately after setting `DATA_DIR`, `RANK_DIR` and `OUT`. It needs `papers_thailand.csv` and annual SCImago files for 2016–2025. The helper module is embedded, so no separate module import is needed for this notebook.
 
