@@ -1,14 +1,27 @@
 # Comparing v1 and v2 without losing the original evidence
 
-This package now contains the actual raw files used in the fresh audit, not only processed results. The same Thai raw publication CSV supplies both versions. The differences arise from code, ranking population, coverage of ranking years, duplicate handling and reporting units; separate synthetic v1 and v2 raw datasets should not be created.
+The private audit package contains the actual raw files used in the fresh audit, not only processed results. The public repository contains code and selected aggregate outputs only. The same Thai raw publication CSV supplies both versions. The differences arise from code, ranking population, coverage of ranking years, duplicate handling and reporting units; separate synthetic v1 and v2 raw datasets should not be created.
 
-## Raw inputs included
+## Private local inputs
 
 - `raw_data/papers_thailand.csv`: 186,115 rows, 183,419 unique publication IDs.
 - `raw_data/scimagojr 2015.csv` through `raw_data/scimagojr 2025.csv`: all eleven annual ranking files. These contain the sources needed to reconstruct both all-scored-source and quartile-labelled populations.
 - All input files are copied byte-for-byte. Their SHA-256 values agree with the earlier coefficient-audit manifest. The source manifest records their identities and packaged locations.
 
-The raw Singapore and Malaysia publication CSVs were not located. Their saved outputs are preserved, including original reported reference estimates, final revised estimates and common-sample ranking checks. Those saved tables permit comparison of results, but they do not substitute for raw data when conducting new analyses.
+The Singapore and Malaysia raw publication CSVs were subsequently recovered. The latest seven-stage audit uses all three original CSVs and reproduces the 18 archived country-period endpoints. The older Thailand-only comparison below is retained for provenance.
+
+## Current three-country audit (Appendix A8)
+
+From the repository root, with local publication and ranking files (use `scimagojr YYYY.csv` filenames):
+
+```bash
+python second_round/three_country_version_audit.py \
+  --data-root /path/to/publication_csvs \
+  --rank-dir /path/to/ranking_csvs \
+  --out /path/to/private/audit_results
+```
+
+The script writes `coefficient_bridge.csv`, `endpoint_validation.csv`, `ranking_universe_counts.csv` and private record-level matching outputs. Keep the latter local. This is the current seven-stage point-estimate reconciliation underlying Appendix Tables A7–A9, not a bootstrap analysis.
 
 ## Code versions
 
