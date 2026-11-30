@@ -1,0 +1,2 @@
+country,period,exclusion,b,B,excess_pct_expected,excess_pct_observed,b_percentile_units,observed_window,expected_window,n,status,journals,bootstrap,reps_requested
+Thailand,2016-2025,omit_top5,-0.0367140100143512,-99.8241016422071,-0.7342802002870247,-0.7397117572597784,-0.0367140100143512,13495.0,13594.824101642207,171531.0,ok,14074,paper,0
