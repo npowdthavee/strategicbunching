@@ -1,0 +1,28 @@
+exhibit,source,output,validation
+Table 1,analysis_notebook.ipynb,outputs/manuscript/table01_quartile_percentages.csv,Reproduced numerically
+Figure 1,analysis_notebook.ipynb,outputs/manuscript/fig02_thailand_pooled_data.csv,Reproduced numerically
+Figure 2,analysis_notebook.ipynb,outputs/manuscript/fig03_thailand_periods_data.csv,Reproduced numerically
+Figure 3,analysis_notebook.ipynb,outputs/manuscript/fig04_thailand_singapore_data.csv + fig09_malaysia_data.csv,Reproduced numerical panels; final assembly separate
+Figure 4,analysis_notebook.ipynb,outputs/manuscript/fig06_original_field_groups_data.csv,Reproduced numerically
+Figure 5,analysis_notebook.ipynb,outputs/uncertainty/journal_uncertainty_summary.csv + journal_influence_top10.csv,Reproduced numerically
+Figure 6,analysis_notebook.ipynb,outputs/manuscript/fig08_thailand_q2_data.csv,Reproduced numerically
+Figure A1,analysis_notebook.ipynb,outputs/timing/annual_lagged_common_sample.csv,Reproduced numerically
+Table A1,second_round/reproduce_appendix_A1_A6.py,table_A1/Table_A1.csv + h4_estimates.csv + h4_contrasts.csv,Original estimates and intervals reproduced; new launcher not independently executed
+Table A2,second_round/journal_exclusion_comparison/compare_exclusions.py,journal_exclusion_comparison/results/fixed_exclusion_estimates.csv + focal_vs_comparison_ci.csv,Reproduced numerically
+Figure A2,second_round/journal_exclusion_comparison/compare_exclusions.py,journal_exclusion_comparison/results/comparison_set_estimates.csv,Reproduced numerically
+Table A3,analysis_notebook.ipynb,outputs/uncertainty/journal_influence_top10.csv,Reproduced numerically
+Table A4,second_round/worldwide_volume_benchmark/check_worldwide_volume.py,worldwide_volume_benchmark/results/window_comparisons_ci.csv,Reproduced numerically
+Figure A3,second_round/worldwide_volume_benchmark/check_worldwide_volume.py,worldwide_volume_benchmark/results/window_comparisons_ci.csv,Reproduced numerically
+Table A5,second_round/quartile_transition_analysis/analyse_quartile_transitions.py,quartile_transition_analysis/results/estimates.csv + strict_sjr_estimates.csv,Reproduced numerically
+Table A6,second_round/quartile_transition_analysis/compare_periods.py,quartile_transition_analysis/period_results/period_estimates.csv,Reproduced numerically
+Figure A4,analysis_notebook.ipynb,outputs/timing/specification_grid.csv,Reproduced numerically
+Figure A5,analysis_notebook.ipynb,outputs/timing/rank_definition_estimates.csv,Reproduced numerically
+Figure A6,second_round/reproduce_appendix_A1_A6.py,figure_A6/Figure_A6.png + boundary_estimates.csv,Original estimates and intervals reproduced; new launcher not independently executed
+Figure A7,analysis_notebook.ipynb,outputs/timing/placebo_cutoffs.csv,Reproduced numerically
+Table A7,second_round/three_country_version_audit.py,input_audit/input_audit.csv + coefficient_bridge.csv,Original 18-endpoint audit reproduced; table transcription
+Table A8,second_round/three_country_version_audit.py,coefficient_bridge.csv,Original 18-endpoint audit reproduced; table transcription
+Table A9,second_round/three_country_version_audit.py,coefficient_bridge.csv + publication_percentile_comparison.csv.gz,Original 18-endpoint audit reproduced; local record-level comparison and table transcription
+Table A10,Editorial comparison with registered plan,Manuscript appendix,Documentary not statistical
+Table A11,Editorial comparison with registered plan,Manuscript appendix,Documentary not statistical
+Table A12,Editorial comparison with registered plan,Manuscript appendix,Documentary not statistical
+Section 4.6 registered fit,second_round/registered_fit_sensitivity.py,registered_fit_sensitivity.csv,Original computation reproduced; alternative SCImago categories are not primary ASJC
